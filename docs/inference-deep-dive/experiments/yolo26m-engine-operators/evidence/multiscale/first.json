@@ -1,0 +1,212 @@
+{
+  "seed": 23,
+  "tensorrt": "8.6.1",
+  "numpy": "2.2.6",
+  "samples": [
+    {
+      "input_sha256": "dac958efbe686b036081b134b55313df674d68a4530b6b1b9a6b7310d4d76922",
+      "outputs": {
+        "/model.2/cv1/act/Mul_output_0": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "3d1c2b0c010d2c6273c4e1260fbca6e598f9e1944eed6d55bddd67d427d732fc",
+          "candidate_sha256": "3d1c2b0c010d2c6273c4e1260fbca6e598f9e1944eed6d55bddd67d427d732fc"
+        },
+        "/model.2/m.0/cv1/act/Mul_output_0": {
+          "values": 819200,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "59c89547fcc3eb2a3191417aef24c1f4fb8f1aa1527302c17667c486a7aa2a04",
+          "candidate_sha256": "59c89547fcc3eb2a3191417aef24c1f4fb8f1aa1527302c17667c486a7aa2a04"
+        },
+        "/model.2/m.0/cv2/act/Mul_output_0": {
+          "values": 819200,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "a626afdeae435c0636827b8f636b2e77a9bc8fd42e39918337ed0e8a87500ae1",
+          "candidate_sha256": "a626afdeae435c0636827b8f636b2e77a9bc8fd42e39918337ed0e8a87500ae1"
+        }
+      }
+    },
+    {
+      "input_sha256": "03fa98fba70ab6bf1b053cb2434b1177efa42964241f621d34851b12baf6d9d7",
+      "outputs": {
+        "/model.2/cv1/act/Mul_output_0": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "8e8361d83e4b7169d248064f8e90c2da8c719cbbe6246fd7932aa292c11dc51b",
+          "candidate_sha256": "8e8361d83e4b7169d248064f8e90c2da8c719cbbe6246fd7932aa292c11dc51b"
+        },
+        "/model.2/m.0/cv1/act/Mul_output_0": {
+          "values": 819200,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "595d4de5bda76577c6933f66649859105b7344c589bb97c164f670add6870486",
+          "candidate_sha256": "595d4de5bda76577c6933f66649859105b7344c589bb97c164f670add6870486"
+        },
+        "/model.2/m.0/cv2/act/Mul_output_0": {
+          "values": 819200,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "ae51bdba5fc3affe8711b8f28c42e061d7b118ef60d7f62c78958d9c60404fe2",
+          "candidate_sha256": "ae51bdba5fc3affe8711b8f28c42e061d7b118ef60d7f62c78958d9c60404fe2"
+        }
+      }
+    },
+    {
+      "input_sha256": "b5f67a66ede58d977a83f4c49d328cd10b5f510df7d154ce4f6210f681668cb2",
+      "outputs": {
+        "/model.2/cv1/act/Mul_output_0": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "1c074476c7017ece0329904e6132c9cc279b1b9ef8cb858af3cdc24bf24c812b",
+          "candidate_sha256": "1c074476c7017ece0329904e6132c9cc279b1b9ef8cb858af3cdc24bf24c812b"
+        },
+        "/model.2/m.0/cv1/act/Mul_output_0": {
+          "values": 819200,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "2e5854b3f30dd8efdacb2fc8ad4e848c68a777f7a07b9ff1b992cb540e644fc8",
+          "candidate_sha256": "2e5854b3f30dd8efdacb2fc8ad4e848c68a777f7a07b9ff1b992cb540e644fc8"
+        },
+        "/model.2/m.0/cv2/act/Mul_output_0": {
+          "values": 819200,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "f353e7273f3ce8162b7f6d1c6cf8e9174b4433688d34f5cbc817e119805c4d0c",
+          "candidate_sha256": "f353e7273f3ce8162b7f6d1c6cf8e9174b4433688d34f5cbc817e119805c4d0c"
+        }
+      }
+    },
+    {
+      "input_sha256": "60d198164a2158bf6ce1d013b864ace912ebe9305264eca714b192030522ed14",
+      "outputs": {
+        "/model.2/cv1/act/Mul_output_0": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "434e8720c19dd01cebf8933975ee83bfbf166768a8e9ac92245975a700ce4453",
+          "candidate_sha256": "434e8720c19dd01cebf8933975ee83bfbf166768a8e9ac92245975a700ce4453"
+        },
+        "/model.2/m.0/cv1/act/Mul_output_0": {
+          "values": 819200,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "f6ecc911f85216f343b76df28b9fc18e4d9dcb720fa31a0a89ab03cd5f79ee27",
+          "candidate_sha256": "f6ecc911f85216f343b76df28b9fc18e4d9dcb720fa31a0a89ab03cd5f79ee27"
+        },
+        "/model.2/m.0/cv2/act/Mul_output_0": {
+          "values": 819200,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "29b9fb35ccbfb7d0640e2298dcb023233f4b706baa093f33c1a54f97b3dc3015",
+          "candidate_sha256": "29b9fb35ccbfb7d0640e2298dcb023233f4b706baa093f33c1a54f97b3dc3015"
+        }
+      }
+    }
+  ],
+  "distribution": "FP32 standard normal cast to FP16 HWC8",
+  "dimensions": {
+    "/model.1/act/Mul_output_0": [
+      1,
+      128,
+      160,
+      160
+    ],
+    "/model.2/cv1/act/Mul_output_0": [
+      1,
+      128,
+      160,
+      160
+    ],
+    "/model.2/m.0/cv1/act/Mul_output_0": [
+      1,
+      32,
+      160,
+      160
+    ],
+    "/model.2/m.0/cv2/act/Mul_output_0": [
+      1,
+      32,
+      160,
+      160
+    ]
+  },
+  "sha256": {
+    "artifacts/yolo26m-projections/ptail.onnx": "d1916cb2bd63ad3caab0c9ffcc7816ddb88dca73514340a5011de1308482d487",
+    "artifacts/yolo26m-fusion/soft.onnx": "decf9b0ca152d6b534cde87e440c894ddea6c98ef725d05263ba889583d27138",
+    "artifacts/yolo26m-fusion/libtuned.so": "ce9d6f774ae6066432180d92139936ddea39bf691e4326c437d5f3559166d575"
+  },
+  "values": 19660800,
+  "nonfinite_pairs": 0,
+  "bitwise_mismatched_values": 0,
+  "old": [
+    {
+      "Name": "/model.2/cv1/projection_coefficients",
+      "LayerType": "Constant",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": null
+    },
+    {
+      "Name": "/model.2/cv1/Projection",
+      "LayerType": "PluginV2",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": "YoloProjection"
+    },
+    {
+      "Name": "/model.2/m.0/Dual/projection_coefficients",
+      "LayerType": "Constant",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": null
+    },
+    {
+      "Name": "/model.2/m.0/Dual",
+      "LayerType": "PluginV2",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": "YoloDual"
+    }
+  ],
+  "new": [
+    {
+      "Name": "/model.2/cv1/projection_coefficients",
+      "LayerType": "Constant",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": null
+    },
+    {
+      "Name": "/model.2/m.0/Dual/projection_coefficients",
+      "LayerType": "Constant",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": null
+    },
+    {
+      "Name": "/model.2/Front",
+      "LayerType": "PluginV2",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": "YoloFront"
+    }
+  ],
+  "passed": true
+}

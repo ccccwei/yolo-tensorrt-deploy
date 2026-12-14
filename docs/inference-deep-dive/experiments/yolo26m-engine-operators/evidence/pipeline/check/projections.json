@@ -1,0 +1,1014 @@
+{
+  "seed": 23,
+  "samples": 4,
+  "tensorrt": "8.6.1",
+  "numpy": "2.2.6",
+  "distribution": "standard normal in FP32 cast to FP16, RNG reset per case",
+  "sha256": {
+    "artifacts/yolo26m-roofline/narrow.onnx": "fb80bf54f4fed9e7269dd645b613b96f569c715f879ca91ed948521b2e59d3a0",
+    "artifacts/yolo26m-pipeline/final.onnx": "fa6034a7bb806db551fe83fc41e02e05c64b5ae4efcba2d9b7e6ccdb86bcf23f",
+    "artifacts/yolo26m-pipeline/pipeline.so": "b4929eeaaefa91b915d3c30079658b175fa14771d5a1959a2f4b99d9d3f1c5ce",
+    "artifacts/yolo26m-roofline/selected/combined.layers.json": "dac349dc808c3310053845f48ab1f80d27f3d2b8f060c9e82d13434f10286348",
+    "artifacts/yolo26m-roofline/narrow-base.cache": "fcdff536944e9344931114714e3725ea05ef1168a60e25e2ffead9cd64a8cd1c"
+  },
+  "cases": {
+    "entry4": {
+      "inputs": [
+        "/model.3/act/Mul_output_0"
+      ],
+      "outputs": [
+        "/model.4/cv1/act/Mul_output_0"
+      ],
+      "dimensions": {
+        "/model.3/act/Mul_output_0": [
+          1,
+          256,
+          80,
+          80
+        ],
+        "/model.4/cv1/act/Mul_output_0": [
+          1,
+          256,
+          80,
+          80
+        ]
+      },
+      "tactic_match": true,
+      "forced": true,
+      "expected": {
+        "Name": "/model.4/cv1/conv/Conv + PWN(PWN(/model.4/cv1/act/Sigmoid), /model.4/cv1/act/Mul)",
+        "LayerType": "CaskConvolution",
+        "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable",
+        "TacticValue": "0x3ad5c48c521207bf",
+        "PluginType": null
+      },
+      "control_layers": [
+        {
+          "Name": "/model.4/cv1/conv/Conv + PWN(PWN(/model.4/cv1/act/Sigmoid), /model.4/cv1/act/Mul)",
+          "LayerType": "CaskConvolution",
+          "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable",
+          "TacticValue": "0x3ad5c48c521207bf",
+          "PluginType": null
+        }
+      ],
+      "candidate_layers": [
+        {
+          "Name": "/model.4/cv1/projection_coefficients",
+          "LayerType": "Constant",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.4/cv1/Projection",
+          "LayerType": "PluginV2",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": "YoloProjection"
+        }
+      ],
+      "samples": [
+        {
+          "input_sha256": {
+            "/model.3/act/Mul_output_0": "cd77a38160fc0bb47d44109eeecd5459c1f963a2ffe6d91fa54e86eac02d5de7"
+          },
+          "outputs": {
+            "/model.4/cv1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "b98febf25475f7fc1efb753a25611d5d179b0981bfc67873079209b23af84d07",
+              "candidate_sha256": "b98febf25475f7fc1efb753a25611d5d179b0981bfc67873079209b23af84d07"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.3/act/Mul_output_0": "bdd818e8c2ce3785ec96f4f238b7410de02630c81b195e5d45b28a51842a7973"
+          },
+          "outputs": {
+            "/model.4/cv1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "07cb666781bc840c2179d6ea61db517cbb0f6369574482a4e0891a48ff06720b",
+              "candidate_sha256": "07cb666781bc840c2179d6ea61db517cbb0f6369574482a4e0891a48ff06720b"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.3/act/Mul_output_0": "9044794a3d5d271c9ddc9848ca42a5bdc6ea0bb70d3df1d64f7ccdb42014b754"
+          },
+          "outputs": {
+            "/model.4/cv1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "b4400a4b265882e8994767f8cfd5207d69efa320dd051ec1d2933908aab93cbd",
+              "candidate_sha256": "b4400a4b265882e8994767f8cfd5207d69efa320dd051ec1d2933908aab93cbd"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.3/act/Mul_output_0": "509fd98e4f2004b086fdc27acec996522526f7c74670a052d674fd94fe250557"
+          },
+          "outputs": {
+            "/model.4/cv1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "7bc8965f89d1418c2684c01107fbf1ff0ea7c061d27f7c6ed059c4554bad9ab7",
+              "candidate_sha256": "7bc8965f89d1418c2684c01107fbf1ff0ea7c061d27f7c6ed059c4554bad9ab7"
+            }
+          }
+        }
+      ],
+      "values": 6553600,
+      "bitwise_mismatched_values": 0,
+      "nonfinite_pairs": 0,
+      "passed": true
+    },
+    "exit4": {
+      "inputs": [
+        "/model.4/cv1/act/Mul_output_0",
+        "/model.4/m.0/cv3/act/Mul_output_0"
+      ],
+      "outputs": [
+        "/model.4/cv2/act/Mul_output_0"
+      ],
+      "dimensions": {
+        "/model.4/cv1/act/Mul_output_0": [
+          1,
+          256,
+          80,
+          80
+        ],
+        "/model.4/m.0/cv3/act/Mul_output_0": [
+          1,
+          128,
+          80,
+          80
+        ],
+        "/model.4/cv2/act/Mul_output_0": [
+          1,
+          512,
+          80,
+          80
+        ]
+      },
+      "tactic_match": true,
+      "forced": true,
+      "expected": {
+        "Name": "/model.4/cv2/conv/Conv + PWN(PWN(/model.4/cv2/act/Sigmoid), /model.4/cv2/act/Mul)",
+        "LayerType": "CaskConvolution",
+        "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable",
+        "TacticValue": "0x3ad5c48c521207bf",
+        "PluginType": null
+      },
+      "control_layers": [
+        {
+          "Name": "/model.4/cv1/act/Mul_output_0 copy",
+          "LayerType": "Reformat",
+          "TacticName": null,
+          "TacticValue": "0x00000000000003ea",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.4/m.0/cv3/act/Mul_output_0 copy",
+          "LayerType": "Reformat",
+          "TacticName": null,
+          "TacticValue": "0x00000000000003ea",
+          "PluginType": null
+        },
+        {
+          "Name": "Reformatting CopyNode for Input Tensor 0 to /model.4/cv2/conv/Conv + PWN(PWN(/model.4/cv2/act/Sigmoid), /model.4/cv2/act/Mul)",
+          "LayerType": "NoOp",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.4/cv2/conv/Conv + PWN(PWN(/model.4/cv2/act/Sigmoid), /model.4/cv2/act/Mul)",
+          "LayerType": "CaskConvolution",
+          "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable",
+          "TacticValue": "0x3ad5c48c521207bf",
+          "PluginType": null
+        }
+      ],
+      "candidate_layers": [
+        {
+          "Name": "/model.4/cv2/projection_coefficients",
+          "LayerType": "Constant",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.4/cv2/Projection",
+          "LayerType": "PluginV2",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": "YoloProjection"
+        }
+      ],
+      "samples": [
+        {
+          "input_sha256": {
+            "/model.4/cv1/act/Mul_output_0": "cd77a38160fc0bb47d44109eeecd5459c1f963a2ffe6d91fa54e86eac02d5de7",
+            "/model.4/m.0/cv3/act/Mul_output_0": "431ba9388412d9919c054501ffb6cb177b48fefba313112b500add64225e714b"
+          },
+          "outputs": {
+            "/model.4/cv2/act/Mul_output_0": {
+              "values": 3276800,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "aa08c5b61a0349e3de2e5808a324d501e38ff4402dbedab86077f46ff93f0683",
+              "candidate_sha256": "aa08c5b61a0349e3de2e5808a324d501e38ff4402dbedab86077f46ff93f0683"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.4/cv1/act/Mul_output_0": "1a350315773df9292b87e0c84f657fcbfe7853ed47de1a6c98dc2f1ca7455928",
+            "/model.4/m.0/cv3/act/Mul_output_0": "97f0abe234dd1ad865365a87e8ef7debc8c269c539023ee8d483e3e87a24e6ae"
+          },
+          "outputs": {
+            "/model.4/cv2/act/Mul_output_0": {
+              "values": 3276800,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "81455f280d4c939a7c81efa2ce54d2f0a843f0ba54f1aa87a6b258fa42fc2d10",
+              "candidate_sha256": "81455f280d4c939a7c81efa2ce54d2f0a843f0ba54f1aa87a6b258fa42fc2d10"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.4/cv1/act/Mul_output_0": "509fd98e4f2004b086fdc27acec996522526f7c74670a052d674fd94fe250557",
+            "/model.4/m.0/cv3/act/Mul_output_0": "fd2303467454197f770972d128d56fad3e6e117fa179a7dbe640572f18d490c5"
+          },
+          "outputs": {
+            "/model.4/cv2/act/Mul_output_0": {
+              "values": 3276800,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "82543c3ea22427f990a0748ef8ec8f806d5684450850de26888377feed7fdc6f",
+              "candidate_sha256": "82543c3ea22427f990a0748ef8ec8f806d5684450850de26888377feed7fdc6f"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.4/cv1/act/Mul_output_0": "250b94161c252b034ffd7d4babc5d23c934b57eccd6d7e5ff9ff93cb77d7492e",
+            "/model.4/m.0/cv3/act/Mul_output_0": "a31de32524d33c9fe6818832a90d13c615f4464b28b6c352fff5e7ad4375bc42"
+          },
+          "outputs": {
+            "/model.4/cv2/act/Mul_output_0": {
+              "values": 3276800,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "9bde2107201abb513d6c13ee695aba895902d451036f4d8a1d8b63ce476d8255",
+              "candidate_sha256": "9bde2107201abb513d6c13ee695aba895902d451036f4d8a1d8b63ce476d8255"
+            }
+          }
+        }
+      ],
+      "values": 13107200,
+      "bitwise_mismatched_values": 0,
+      "nonfinite_pairs": 0,
+      "passed": true
+    },
+    "up40": {
+      "inputs": [
+        "/model.10/cv2/act/Mul_output_0",
+        "/model.6/cv2/act/Mul_output_0"
+      ],
+      "outputs": [
+        "/model.13/cv1/act/Mul_output_0"
+      ],
+      "dimensions": {
+        "/model.10/cv2/act/Mul_output_0": [
+          1,
+          512,
+          20,
+          20
+        ],
+        "/model.6/cv2/act/Mul_output_0": [
+          1,
+          512,
+          40,
+          40
+        ],
+        "/model.13/cv1/act/Mul_output_0": [
+          1,
+          512,
+          40,
+          40
+        ]
+      },
+      "tactic_match": true,
+      "forced": true,
+      "expected": {
+        "Name": "/model.13/cv1/conv/Conv + PWN(PWN(/model.13/cv1/act/Sigmoid), /model.13/cv1/act/Mul)",
+        "LayerType": "CaskConvolution",
+        "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x128x32_stage3_warpsize4x2x1_g1_tensor16x8x16_t1r1s1_linkable",
+        "TacticValue": "0x91370b1d42b9a3f6",
+        "PluginType": null
+      },
+      "control_layers": [
+        {
+          "Name": "/model.11/Resize",
+          "LayerType": "Resize",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000005",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.11/Resize_output_0 copy",
+          "LayerType": "Reformat",
+          "TacticName": null,
+          "TacticValue": "0x00000000000003ea",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.6/cv2/act/Mul_output_0 copy",
+          "LayerType": "Reformat",
+          "TacticName": null,
+          "TacticValue": "0x00000000000003ea",
+          "PluginType": null
+        },
+        {
+          "Name": "Reformatting CopyNode for Input Tensor 0 to /model.13/cv1/conv/Conv + PWN(PWN(/model.13/cv1/act/Sigmoid), /model.13/cv1/act/Mul)",
+          "LayerType": "NoOp",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.13/cv1/conv/Conv + PWN(PWN(/model.13/cv1/act/Sigmoid), /model.13/cv1/act/Mul)",
+          "LayerType": "CaskConvolution",
+          "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x128x32_stage3_warpsize4x2x1_g1_tensor16x8x16_t1r1s1_linkable",
+          "TacticValue": "0x91370b1d42b9a3f6",
+          "PluginType": null
+        }
+      ],
+      "candidate_layers": [
+        {
+          "Name": "/model.13/cv1/projection_coefficients",
+          "LayerType": "Constant",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.13/cv1/Projection",
+          "LayerType": "PluginV2",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": "YoloProjection"
+        }
+      ],
+      "samples": [
+        {
+          "input_sha256": {
+            "/model.10/cv2/act/Mul_output_0": "ab43c3bf2a1d7f9885ada093cc7893c9ed86108763424a56e5fc8e8cc2f2e31f",
+            "/model.6/cv2/act/Mul_output_0": "9474c82730defb23f015eb06c3d682729efd070b13bf1d095bf2dd63df8b87a2"
+          },
+          "outputs": {
+            "/model.13/cv1/act/Mul_output_0": {
+              "values": 819200,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "7897ad60a935f14c549b370890416edba62aa8f4b57c8f4c7d2168c13e4dfe5f",
+              "candidate_sha256": "7897ad60a935f14c549b370890416edba62aa8f4b57c8f4c7d2168c13e4dfe5f"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.10/cv2/act/Mul_output_0": "a1277be30e052ca1c063a52db5ad67f91e9ffa09699adf8151c09b73e623143c",
+            "/model.6/cv2/act/Mul_output_0": "0dd6bf31ba774d66995cffdf0254a6754ba96f1b35ad1994201d083a421e9585"
+          },
+          "outputs": {
+            "/model.13/cv1/act/Mul_output_0": {
+              "values": 819200,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "831fbedc18e089a15be1304760fcb316c8c0b6d6d5c4e84d0242343b871f922e",
+              "candidate_sha256": "831fbedc18e089a15be1304760fcb316c8c0b6d6d5c4e84d0242343b871f922e"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.10/cv2/act/Mul_output_0": "438a909b24b59c12029fcf3f75970a10dbba1df038a816f1cf4129f8e9fbc0df",
+            "/model.6/cv2/act/Mul_output_0": "9155a596ea0902c4d76cf8994478d7141f13dfa649d0b1d6be12deda239f3c5a"
+          },
+          "outputs": {
+            "/model.13/cv1/act/Mul_output_0": {
+              "values": 819200,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "9d5e347cb392680f25974d0ec288a18d13842ef2379a91680205beea97fe2925",
+              "candidate_sha256": "9d5e347cb392680f25974d0ec288a18d13842ef2379a91680205beea97fe2925"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.10/cv2/act/Mul_output_0": "20b21d169f76b763206805d7df8821e7e7d2c6eda77e964ea749d2542919fa81",
+            "/model.6/cv2/act/Mul_output_0": "5490134e7ae30f162f4b79e56479e40d911d11f37027d72809b08dfef84e7736"
+          },
+          "outputs": {
+            "/model.13/cv1/act/Mul_output_0": {
+              "values": 819200,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "263074df1b5257bcfbbd8e811f4dab780347cb94858a2af7f0e6024a9b93eb19",
+              "candidate_sha256": "263074df1b5257bcfbbd8e811f4dab780347cb94858a2af7f0e6024a9b93eb19"
+            }
+          }
+        }
+      ],
+      "values": 3276800,
+      "bitwise_mismatched_values": 0,
+      "nonfinite_pairs": 0,
+      "passed": true
+    },
+    "neck": {
+      "inputs": [
+        "/model.13/cv2/act/Mul_output_0",
+        "/model.4/cv2/act/Mul_output_0"
+      ],
+      "outputs": [
+        "/model.16/cv1/act/Mul_output_0"
+      ],
+      "dimensions": {
+        "/model.13/cv2/act/Mul_output_0": [
+          1,
+          512,
+          40,
+          40
+        ],
+        "/model.4/cv2/act/Mul_output_0": [
+          1,
+          512,
+          80,
+          80
+        ],
+        "/model.16/cv1/act/Mul_output_0": [
+          1,
+          256,
+          80,
+          80
+        ]
+      },
+      "tactic_match": true,
+      "forced": true,
+      "expected": {
+        "Name": "/model.16/cv1/conv/Conv + PWN(PWN(/model.16/cv1/act/Sigmoid), /model.16/cv1/act/Mul)",
+        "LayerType": "CaskConvolution",
+        "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x128x32_stage3_warpsize4x2x1_g1_tensor16x8x16_t1r1s1_linkable",
+        "TacticValue": "0x91370b1d42b9a3f6",
+        "PluginType": null
+      },
+      "control_layers": [
+        {
+          "Name": "/model.14/Resize",
+          "LayerType": "Resize",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000005",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.14/Resize_output_0 copy",
+          "LayerType": "Reformat",
+          "TacticName": null,
+          "TacticValue": "0x00000000000003ea",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.4/cv2/act/Mul_output_0 copy",
+          "LayerType": "Reformat",
+          "TacticName": null,
+          "TacticValue": "0x00000000000003ea",
+          "PluginType": null
+        },
+        {
+          "Name": "Reformatting CopyNode for Input Tensor 0 to /model.16/cv1/conv/Conv + PWN(PWN(/model.16/cv1/act/Sigmoid), /model.16/cv1/act/Mul)",
+          "LayerType": "NoOp",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.16/cv1/conv/Conv + PWN(PWN(/model.16/cv1/act/Sigmoid), /model.16/cv1/act/Mul)",
+          "LayerType": "CaskConvolution",
+          "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x128x32_stage3_warpsize4x2x1_g1_tensor16x8x16_t1r1s1_linkable",
+          "TacticValue": "0x91370b1d42b9a3f6",
+          "PluginType": null
+        }
+      ],
+      "candidate_layers": [
+        {
+          "Name": "/model.16/cv1/projection_coefficients",
+          "LayerType": "Constant",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.16/cv1/Projection",
+          "LayerType": "PluginV2",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": "YoloProjection"
+        }
+      ],
+      "samples": [
+        {
+          "input_sha256": {
+            "/model.13/cv2/act/Mul_output_0": "ed8773b360345cdd64924f96061c71ecb23e934e1bd1e097770a78045c8baeee",
+            "/model.4/cv2/act/Mul_output_0": "4b56cd3ef5ddad6dddd8f73af1a4702161627a6ce43063900d797dddcb153e69"
+          },
+          "outputs": {
+            "/model.16/cv1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "5067df6c83bb3b6cc3c5edb05e6bfde397d5282ed5a58e33b24247d212de1dba",
+              "candidate_sha256": "5067df6c83bb3b6cc3c5edb05e6bfde397d5282ed5a58e33b24247d212de1dba"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.13/cv2/act/Mul_output_0": "97f0abe234dd1ad865365a87e8ef7debc8c269c539023ee8d483e3e87a24e6ae",
+            "/model.4/cv2/act/Mul_output_0": "c512d93609d52bf4cbe846a2b454d98c9a974ef342d6e12668cfa63aad4e9fa6"
+          },
+          "outputs": {
+            "/model.16/cv1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "0da837b5430a34bb4517cbd23abcef5e1dc006859d172215583cb54ad2fb0322",
+              "candidate_sha256": "0da837b5430a34bb4517cbd23abcef5e1dc006859d172215583cb54ad2fb0322"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.13/cv2/act/Mul_output_0": "d5fe1ffd57e04be2109e0db0065b58b30db736092b83e1421faed41dcae8929e",
+            "/model.4/cv2/act/Mul_output_0": "5fbc1fe32b63f269c17b0ad95511cc301ff41ec4b183191ed0cd621d3f3a86cf"
+          },
+          "outputs": {
+            "/model.16/cv1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "e9a87ecb2fa26b73dd88ad7d47cd2d8b75e14ef741b6ea22c4b9b09d0ac02ee0",
+              "candidate_sha256": "e9a87ecb2fa26b73dd88ad7d47cd2d8b75e14ef741b6ea22c4b9b09d0ac02ee0"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.13/cv2/act/Mul_output_0": "32393b348ec2137dfdfe443879bec3dbb6a3d722ea72f46dba54763407e84284",
+            "/model.4/cv2/act/Mul_output_0": "1c9224133f4404de9dfd719bcf1420a77593a3845afc07b8f0d78377cae8f5cd"
+          },
+          "outputs": {
+            "/model.16/cv1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "3b22104fe299545a6686d5315cc97c17c01ef0edf79ad6e4120c835e18274107",
+              "candidate_sha256": "3b22104fe299545a6686d5315cc97c17c01ef0edf79ad6e4120c835e18274107"
+            }
+          }
+        }
+      ],
+      "values": 6553600,
+      "bitwise_mismatched_values": 0,
+      "nonfinite_pairs": 0,
+      "passed": true
+    },
+    "exit16": {
+      "inputs": [
+        "/model.16/cv1/act/Mul_output_0",
+        "/model.16/m.0/cv3/act/Mul_output_0"
+      ],
+      "outputs": [
+        "/model.16/cv2/act/Mul_output_0"
+      ],
+      "dimensions": {
+        "/model.16/cv1/act/Mul_output_0": [
+          1,
+          256,
+          80,
+          80
+        ],
+        "/model.16/m.0/cv3/act/Mul_output_0": [
+          1,
+          128,
+          80,
+          80
+        ],
+        "/model.16/cv2/act/Mul_output_0": [
+          1,
+          256,
+          80,
+          80
+        ]
+      },
+      "tactic_match": true,
+      "forced": true,
+      "expected": {
+        "Name": "/model.16/cv2/conv/Conv + PWN(PWN(/model.16/cv2/act/Sigmoid), /model.16/cv2/act/Mul)",
+        "LayerType": "CaskConvolution",
+        "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable",
+        "TacticValue": "0x3ad5c48c521207bf",
+        "PluginType": null
+      },
+      "control_layers": [
+        {
+          "Name": "/model.16/cv1/act/Mul_output_0 copy",
+          "LayerType": "Reformat",
+          "TacticName": null,
+          "TacticValue": "0x00000000000003ea",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.16/m.0/cv3/act/Mul_output_0 copy",
+          "LayerType": "Reformat",
+          "TacticName": null,
+          "TacticValue": "0x00000000000003ea",
+          "PluginType": null
+        },
+        {
+          "Name": "Reformatting CopyNode for Input Tensor 0 to /model.16/cv2/conv/Conv + PWN(PWN(/model.16/cv2/act/Sigmoid), /model.16/cv2/act/Mul)",
+          "LayerType": "NoOp",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.16/cv2/conv/Conv + PWN(PWN(/model.16/cv2/act/Sigmoid), /model.16/cv2/act/Mul)",
+          "LayerType": "CaskConvolution",
+          "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable",
+          "TacticValue": "0x3ad5c48c521207bf",
+          "PluginType": null
+        }
+      ],
+      "candidate_layers": [
+        {
+          "Name": "/model.16/cv2/projection_coefficients",
+          "LayerType": "Constant",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.16/cv2/Projection",
+          "LayerType": "PluginV2",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": "YoloProjection"
+        }
+      ],
+      "samples": [
+        {
+          "input_sha256": {
+            "/model.16/cv1/act/Mul_output_0": "cd77a38160fc0bb47d44109eeecd5459c1f963a2ffe6d91fa54e86eac02d5de7",
+            "/model.16/m.0/cv3/act/Mul_output_0": "431ba9388412d9919c054501ffb6cb177b48fefba313112b500add64225e714b"
+          },
+          "outputs": {
+            "/model.16/cv2/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "0d7fe32880e1dc27ba777bb38dcd4fe820569206f4d60531fdabc5950cb228ad",
+              "candidate_sha256": "0d7fe32880e1dc27ba777bb38dcd4fe820569206f4d60531fdabc5950cb228ad"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.16/cv1/act/Mul_output_0": "1a350315773df9292b87e0c84f657fcbfe7853ed47de1a6c98dc2f1ca7455928",
+            "/model.16/m.0/cv3/act/Mul_output_0": "97f0abe234dd1ad865365a87e8ef7debc8c269c539023ee8d483e3e87a24e6ae"
+          },
+          "outputs": {
+            "/model.16/cv2/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "24a85de1b9243b579d9b1e4ddf79de6e82ea2520b34c59b54ee04622aa4bf987",
+              "candidate_sha256": "24a85de1b9243b579d9b1e4ddf79de6e82ea2520b34c59b54ee04622aa4bf987"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.16/cv1/act/Mul_output_0": "509fd98e4f2004b086fdc27acec996522526f7c74670a052d674fd94fe250557",
+            "/model.16/m.0/cv3/act/Mul_output_0": "fd2303467454197f770972d128d56fad3e6e117fa179a7dbe640572f18d490c5"
+          },
+          "outputs": {
+            "/model.16/cv2/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "8cf4055e7b1a0d7d8755523d45cfcfd2e2e7d889c25257ffdf152a994cc51bd4",
+              "candidate_sha256": "8cf4055e7b1a0d7d8755523d45cfcfd2e2e7d889c25257ffdf152a994cc51bd4"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.16/cv1/act/Mul_output_0": "250b94161c252b034ffd7d4babc5d23c934b57eccd6d7e5ff9ff93cb77d7492e",
+            "/model.16/m.0/cv3/act/Mul_output_0": "a31de32524d33c9fe6818832a90d13c615f4464b28b6c352fff5e7ad4375bc42"
+          },
+          "outputs": {
+            "/model.16/cv2/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "961679ba1f593ce455f00c952695fa6dd69c5e0f385aba26af398f28aba7a361",
+              "candidate_sha256": "961679ba1f593ce455f00c952695fa6dd69c5e0f385aba26af398f28aba7a361"
+            }
+          }
+        }
+      ],
+      "values": 6553600,
+      "bitwise_mismatched_values": 0,
+      "nonfinite_pairs": 0,
+      "passed": true
+    },
+    "head0": {
+      "inputs": [
+        "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Mul_output_0"
+      ],
+      "outputs": [
+        "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul_output_0"
+      ],
+      "dimensions": {
+        "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Mul_output_0": [
+          1,
+          256,
+          80,
+          80
+        ],
+        "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul_output_0": [
+          1,
+          256,
+          80,
+          80
+        ]
+      },
+      "tactic_match": true,
+      "forced": true,
+      "expected": {
+        "Name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/conv/Conv + PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Sigmoid), /model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul)",
+        "LayerType": "CaskConvolution",
+        "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable",
+        "TacticValue": "0x3ad5c48c521207bf",
+        "PluginType": null
+      },
+      "control_layers": [
+        {
+          "Name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/conv/Conv + PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Sigmoid), /model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul)",
+          "LayerType": "CaskConvolution",
+          "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable",
+          "TacticValue": "0x3ad5c48c521207bf",
+          "PluginType": null
+        }
+      ],
+      "candidate_layers": [
+        {
+          "Name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/projection_coefficients",
+          "LayerType": "Constant",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/Projection",
+          "LayerType": "PluginV2",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": "YoloProjection"
+        }
+      ],
+      "samples": [
+        {
+          "input_sha256": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Mul_output_0": "cd77a38160fc0bb47d44109eeecd5459c1f963a2ffe6d91fa54e86eac02d5de7"
+          },
+          "outputs": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "ee83b00e910bc3b6e718d410bdbf5f795ba0c36d8dd36cc7fc90634bab6bee39",
+              "candidate_sha256": "ee83b00e910bc3b6e718d410bdbf5f795ba0c36d8dd36cc7fc90634bab6bee39"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Mul_output_0": "bdd818e8c2ce3785ec96f4f238b7410de02630c81b195e5d45b28a51842a7973"
+          },
+          "outputs": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "360621dae172a24e07e3b8c27a9808a135cd7abf110b1120d297ebe878c14444",
+              "candidate_sha256": "360621dae172a24e07e3b8c27a9808a135cd7abf110b1120d297ebe878c14444"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Mul_output_0": "9044794a3d5d271c9ddc9848ca42a5bdc6ea0bb70d3df1d64f7ccdb42014b754"
+          },
+          "outputs": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "a4a1224bbb0683c91bb8b8b83e7ecd38af5adf7143e08d421980807ea583d50f",
+              "candidate_sha256": "a4a1224bbb0683c91bb8b8b83e7ecd38af5adf7143e08d421980807ea583d50f"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Mul_output_0": "509fd98e4f2004b086fdc27acec996522526f7c74670a052d674fd94fe250557"
+          },
+          "outputs": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "3453b578aa5f241396efa651be8416d3bb21e8a6dbcc2a806f1660faef5c9d29",
+              "candidate_sha256": "3453b578aa5f241396efa651be8416d3bb21e8a6dbcc2a806f1660faef5c9d29"
+            }
+          }
+        }
+      ],
+      "values": 6553600,
+      "bitwise_mismatched_values": 0,
+      "nonfinite_pairs": 0,
+      "passed": true
+    },
+    "head1": {
+      "inputs": [
+        "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Mul_output_0"
+      ],
+      "outputs": [
+        "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul_output_0"
+      ],
+      "dimensions": {
+        "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Mul_output_0": [
+          1,
+          256,
+          80,
+          80
+        ],
+        "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul_output_0": [
+          1,
+          256,
+          80,
+          80
+        ]
+      },
+      "tactic_match": true,
+      "forced": true,
+      "expected": {
+        "Name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/conv/Conv + PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Sigmoid), /model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul)",
+        "LayerType": "CaskConvolution",
+        "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable",
+        "TacticValue": "0x3ad5c48c521207bf",
+        "PluginType": null
+      },
+      "control_layers": [
+        {
+          "Name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/conv/Conv + PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Sigmoid), /model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul)",
+          "LayerType": "CaskConvolution",
+          "TacticName": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable",
+          "TacticValue": "0x3ad5c48c521207bf",
+          "PluginType": null
+        }
+      ],
+      "candidate_layers": [
+        {
+          "Name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/projection_coefficients",
+          "LayerType": "Constant",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": null
+        },
+        {
+          "Name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/Projection",
+          "LayerType": "PluginV2",
+          "TacticName": null,
+          "TacticValue": "0x0000000000000000",
+          "PluginType": "YoloProjection"
+        }
+      ],
+      "samples": [
+        {
+          "input_sha256": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Mul_output_0": "cd77a38160fc0bb47d44109eeecd5459c1f963a2ffe6d91fa54e86eac02d5de7"
+          },
+          "outputs": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "79b378233d827af4232231fa22a9ee343e9c4767c03fa0a7cfb629c1dc8e481a",
+              "candidate_sha256": "79b378233d827af4232231fa22a9ee343e9c4767c03fa0a7cfb629c1dc8e481a"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Mul_output_0": "bdd818e8c2ce3785ec96f4f238b7410de02630c81b195e5d45b28a51842a7973"
+          },
+          "outputs": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "f3d29ec2ecc27bee9b4279150ed5bfc6948f33b81aa0d3c77d70b8aae0c8c4eb",
+              "candidate_sha256": "f3d29ec2ecc27bee9b4279150ed5bfc6948f33b81aa0d3c77d70b8aae0c8c4eb"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Mul_output_0": "9044794a3d5d271c9ddc9848ca42a5bdc6ea0bb70d3df1d64f7ccdb42014b754"
+          },
+          "outputs": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "8798b4c5abab24dec8a0835885d48aa08c21052263a268c97ad605fc5a592fd6",
+              "candidate_sha256": "8798b4c5abab24dec8a0835885d48aa08c21052263a268c97ad605fc5a592fd6"
+            }
+          }
+        },
+        {
+          "input_sha256": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Mul_output_0": "509fd98e4f2004b086fdc27acec996522526f7c74670a052d674fd94fe250557"
+          },
+          "outputs": {
+            "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul_output_0": {
+              "values": 1638400,
+              "bitwise_mismatched_values": 0,
+              "nonfinite_pairs": 0,
+              "max_abs_finite": 0.0,
+              "control_sha256": "d6f4f7feb2a0fccdc7d45922240f76d6d58c1eafbf2141a0c825cd846f2b0d2d",
+              "candidate_sha256": "d6f4f7feb2a0fccdc7d45922240f76d6d58c1eafbf2141a0c825cd846f2b0d2d"
+            }
+          }
+        }
+      ],
+      "values": 6553600,
+      "bitwise_mismatched_values": 0,
+      "nonfinite_pairs": 0,
+      "passed": true
+    }
+  },
+  "all_tactics_match": true,
+  "passed": true
+}

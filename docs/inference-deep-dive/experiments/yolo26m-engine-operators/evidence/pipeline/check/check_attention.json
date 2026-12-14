@@ -1,0 +1,707 @@
+{
+  "seed": 23,
+  "samples": 8,
+  "cases": {
+    "pe10": {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "d2cc45ba078560d4e5ac49c64be4ea77e4da35574d12c82be14b464720c74161",
+      "candidate_sha256": "d2cc45ba078560d4e5ac49c64be4ea77e4da35574d12c82be14b464720c74161",
+      "before": [
+        {
+          "Name": "/model.10/m/m.0/attn/pe/conv/Conv + /model.10/m/m.0/attn/Add",
+          "LayerType": "CaskConvolution",
+          "Inputs": [
+            {
+              "Name": "/model.10/m/m.0/attn/Reshape_2_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            },
+            {
+              "Name": "/model.10/m/m.0/attn/Reshape_1_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "Outputs": [
+            {
+              "Name": "/model.10/m/m.0/attn/Add_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "ParameterType": "Convolution",
+          "Kernel": [
+            3,
+            3
+          ],
+          "PaddingMode": "kEXPLICIT_ROUND_DOWN",
+          "PrePadding": [
+            1,
+            1
+          ],
+          "PostPadding": [
+            1,
+            1
+          ],
+          "Stride": [
+            1,
+            1
+          ],
+          "Dilation": [
+            1,
+            1
+          ],
+          "OutMaps": 256,
+          "Groups": 256,
+          "Weights": {
+            "Type": "Half",
+            "Count": 2304
+          },
+          "Bias": {
+            "Type": "Half",
+            "Count": 256
+          },
+          "HasSparseWeights": 0,
+          "HasDynamicFilter": 0,
+          "HasDynamicBias": 0,
+          "HasResidual": 1,
+          "ConvXAsActInputIdx": -1,
+          "BiasAsActInputIdx": -1,
+          "ResAsActInputIdx": -1,
+          "Activation": "NONE",
+          "HasBias": 1,
+          "HasReLU": 0,
+          "TacticName": "sm50_xmma_fprop_conv3d_c1_k1_f16f16_f16_f16_ndhwcktrsc_ndhwc_tilesize64x16_threadsize64x2_general_alignC8",
+          "TacticValue": "0x004bc40835df5b89",
+          "StreamId": 0,
+          "Metadata": "[ONNX Layer: /model.10/m/m.0/attn/pe/conv/Conv]\u001e[ONNX Layer: /model.10/m/m.0/attn/Add]"
+        }
+      ],
+      "after": [
+        {
+          "Name": "/model.10/m/m.0/attn/pe_coefficients",
+          "LayerType": "Constant",
+          "Inputs": [],
+          "Outputs": [
+            {
+              "Name": "(Unnamed Layer* 0) [Constant]_output",
+              "Location": "Device",
+              "Dimensions": [
+                10,
+                256
+              ],
+              "Format/Datatype": "Row major linear FP16 format"
+            }
+          ],
+          "ParameterType": "Constant",
+          "weights": {
+            "Type": "Float",
+            "Count": 2560
+          },
+          "dimensions": [
+            10,
+            256
+          ],
+          "TacticValue": "0x0000000000000000",
+          "StreamId": 0,
+          "Metadata": ""
+        },
+        {
+          "Name": "/model.10/m/m.0/attn/PeAdd",
+          "LayerType": "PluginV2",
+          "Inputs": [
+            {
+              "Name": "/model.10/m/m.0/attn/Reshape_2_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            },
+            {
+              "Name": "(Unnamed Layer* 0) [Constant]_output",
+              "Location": "Device",
+              "Dimensions": [
+                10,
+                256
+              ],
+              "Format/Datatype": "Row major linear FP16 format"
+            },
+            {
+              "Name": "/model.10/m/m.0/attn/Reshape_1_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Row major linear FP16 format"
+            }
+          ],
+          "Outputs": [
+            {
+              "Name": "/model.10/m/m.0/attn/Add_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "PluginType": "YoloPeAdd20",
+          "PluginVersion": "1",
+          "TacticValue": "0x0000000000000000",
+          "StreamId": 0,
+          "Metadata": "[ONNX Layer: /model.10/m/m.0/attn/PeAdd]"
+        }
+      ]
+    },
+    "slice10": {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "9e6c86915146f821a515337e2b033b6b65ec5d1417947ebce0a3ce52c1a63008",
+      "candidate_sha256": "9e6c86915146f821a515337e2b033b6b65ec5d1417947ebce0a3ce52c1a63008",
+      "layers": [
+        {
+          "Name": "Reformatting CopyNode for Network Input /model.10/cv1/act/Mul_output_0",
+          "LayerType": "NoOp",
+          "Inputs": [
+            {
+              "Name": "/model.10/cv1/act/Mul_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                512,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "Outputs": [
+            {
+              "Name": "Reformatted /model.10/cv1/act/Mul_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                512,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "TacticValue": "0x0000000000000000",
+          "StreamId": 0,
+          "Metadata": ""
+        },
+        {
+          "Name": "/model.10/AttentionSlice",
+          "LayerType": "PluginV2",
+          "Inputs": [
+            {
+              "Name": "Reformatted /model.10/cv1/act/Mul_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                512,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "Outputs": [
+            {
+              "Name": "/model.10/Split_output_1",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "PluginType": "YoloAttentionSlice",
+          "PluginVersion": "1",
+          "TacticValue": "0x0000000000000000",
+          "StreamId": 0,
+          "Metadata": "[ONNX Layer: /model.10/AttentionSlice]"
+        },
+        {
+          "Name": "/model.10/AttentionJoin",
+          "LayerType": "PluginV2",
+          "Inputs": [
+            {
+              "Name": "Reformatted /model.10/cv1/act/Mul_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                512,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            },
+            {
+              "Name": "/model.10/m/m.0/Add_1_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "Outputs": [
+            {
+              "Name": "/model.10/Concat_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                512,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "PluginType": "YoloAttentionJoin512",
+          "PluginVersion": "1",
+          "TacticValue": "0x0000000000000000",
+          "StreamId": 0,
+          "Metadata": "[ONNX Layer: /model.10/AttentionJoin]"
+        }
+      ]
+    },
+    "join10": {
+      "values": 1638400,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "2ef3a6a57d959f70e7ffdf8c3f73f67b4ef2b13b9891fff8e2344dfab71fcf9a",
+      "candidate_sha256": "2ef3a6a57d959f70e7ffdf8c3f73f67b4ef2b13b9891fff8e2344dfab71fcf9a"
+    },
+    "pe22": {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "b34e06045bb977682f79966268f89dcbfba36501cb89135910396f90b8ff9e81",
+      "candidate_sha256": "b34e06045bb977682f79966268f89dcbfba36501cb89135910396f90b8ff9e81",
+      "before": [
+        {
+          "Name": "/model.22/m.0/m.0.1/attn/pe/conv/Conv + /model.22/m.0/m.0.1/attn/Add",
+          "LayerType": "CaskConvolution",
+          "Inputs": [
+            {
+              "Name": "/model.22/m.0/m.0.1/attn/Reshape_2_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            },
+            {
+              "Name": "/model.22/m.0/m.0.1/attn/Reshape_1_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "Outputs": [
+            {
+              "Name": "/model.22/m.0/m.0.1/attn/Add_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "ParameterType": "Convolution",
+          "Kernel": [
+            3,
+            3
+          ],
+          "PaddingMode": "kEXPLICIT_ROUND_DOWN",
+          "PrePadding": [
+            1,
+            1
+          ],
+          "PostPadding": [
+            1,
+            1
+          ],
+          "Stride": [
+            1,
+            1
+          ],
+          "Dilation": [
+            1,
+            1
+          ],
+          "OutMaps": 256,
+          "Groups": 256,
+          "Weights": {
+            "Type": "Half",
+            "Count": 2304
+          },
+          "Bias": {
+            "Type": "Half",
+            "Count": 256
+          },
+          "HasSparseWeights": 0,
+          "HasDynamicFilter": 0,
+          "HasDynamicBias": 0,
+          "HasResidual": 1,
+          "ConvXAsActInputIdx": -1,
+          "BiasAsActInputIdx": -1,
+          "ResAsActInputIdx": -1,
+          "Activation": "NONE",
+          "HasBias": 1,
+          "HasReLU": 0,
+          "TacticName": "sm50_xmma_fprop_conv3d_c1_k1_f16f16_f16_f16_ndhwcktrsc_ndhwc_tilesize64x16_threadsize64x2_general_alignC8",
+          "TacticValue": "0x004bc40835df5b89",
+          "StreamId": 0,
+          "Metadata": "[ONNX Layer: /model.22/m.0/m.0.1/attn/pe/conv/Conv]\u001e[ONNX Layer: /model.22/m.0/m.0.1/attn/Add]"
+        }
+      ],
+      "after": [
+        {
+          "Name": "/model.22/m.0/m.0.1/attn/pe_coefficients",
+          "LayerType": "Constant",
+          "Inputs": [],
+          "Outputs": [
+            {
+              "Name": "(Unnamed Layer* 0) [Constant]_output",
+              "Location": "Device",
+              "Dimensions": [
+                10,
+                256
+              ],
+              "Format/Datatype": "Row major linear FP16 format"
+            }
+          ],
+          "ParameterType": "Constant",
+          "weights": {
+            "Type": "Float",
+            "Count": 2560
+          },
+          "dimensions": [
+            10,
+            256
+          ],
+          "TacticValue": "0x0000000000000000",
+          "StreamId": 0,
+          "Metadata": ""
+        },
+        {
+          "Name": "/model.22/m.0/m.0.1/attn/PeAdd",
+          "LayerType": "PluginV2",
+          "Inputs": [
+            {
+              "Name": "/model.22/m.0/m.0.1/attn/Reshape_2_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            },
+            {
+              "Name": "(Unnamed Layer* 0) [Constant]_output",
+              "Location": "Device",
+              "Dimensions": [
+                10,
+                256
+              ],
+              "Format/Datatype": "Row major linear FP16 format"
+            },
+            {
+              "Name": "/model.22/m.0/m.0.1/attn/Reshape_1_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Row major linear FP16 format"
+            }
+          ],
+          "Outputs": [
+            {
+              "Name": "/model.22/m.0/m.0.1/attn/Add_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "PluginType": "YoloPeAdd20",
+          "PluginVersion": "1",
+          "TacticValue": "0x0000000000000000",
+          "StreamId": 0,
+          "Metadata": "[ONNX Layer: /model.22/m.0/m.0.1/attn/PeAdd]"
+        }
+      ]
+    },
+    "slice22": {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "726035b9e9c1b423e32097956c604aa6ce1f5d26e43edef9f5e0be7b846c2d3a",
+      "candidate_sha256": "726035b9e9c1b423e32097956c604aa6ce1f5d26e43edef9f5e0be7b846c2d3a",
+      "layers": [
+        {
+          "Name": "Reformatting CopyNode for Network Input /model.22/cv1/act/Mul_output_0",
+          "LayerType": "NoOp",
+          "Inputs": [
+            {
+              "Name": "/model.22/cv1/act/Mul_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                512,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "Outputs": [
+            {
+              "Name": "Reformatted /model.22/cv1/act/Mul_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                512,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "TacticValue": "0x0000000000000000",
+          "StreamId": 0,
+          "Metadata": ""
+        },
+        {
+          "Name": "/model.22/AttentionSlice",
+          "LayerType": "PluginV2",
+          "Inputs": [
+            {
+              "Name": "Reformatted /model.22/cv1/act/Mul_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                512,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "Outputs": [
+            {
+              "Name": "/model.22/Split_output_1",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "PluginType": "YoloAttentionSlice",
+          "PluginVersion": "1",
+          "TacticValue": "0x0000000000000000",
+          "StreamId": 0,
+          "Metadata": "[ONNX Layer: /model.22/AttentionSlice]"
+        },
+        {
+          "Name": "/model.22/AttentionJoin",
+          "LayerType": "PluginV2",
+          "Inputs": [
+            {
+              "Name": "Reformatted /model.22/cv1/act/Mul_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                512,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            },
+            {
+              "Name": "/model.22/m.0/m.0.1/Add_1_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                256,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "Outputs": [
+            {
+              "Name": "/model.22/Concat_output_0",
+              "Location": "Device",
+              "Dimensions": [
+                1,
+                768,
+                20,
+                20
+              ],
+              "Format/Datatype": "Channel major FP16 format where channel % 8 == 0"
+            }
+          ],
+          "PluginType": "YoloAttentionJoin768",
+          "PluginVersion": "1",
+          "TacticValue": "0x0000000000000000",
+          "StreamId": 0,
+          "Metadata": "[ONNX Layer: /model.22/AttentionJoin]"
+        }
+      ]
+    },
+    "join22": {
+      "values": 2457600,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "768efb97a2bb959af5cc2c837265b8fd003b081319d515997c56655b8da4ffac",
+      "candidate_sha256": "768efb97a2bb959af5cc2c837265b8fd003b081319d515997c56655b8da4ffac"
+    }
+  },
+  "sha256": {
+    "optimized.onnx": "decf9b0ca152d6b534cde87e440c894ddea6c98ef725d05263ba889583d27138",
+    "pipeline.so": "b4929eeaaefa91b915d3c30079658b175fa14771d5a1959a2f4b99d9d3f1c5ce",
+    "optimized.cache": "74d382da776509eaf036ca3caf1ffafb0ebd5eaaa4e3eb1530fa9133b7e43049"
+  },
+  "candidate_sha256": "fa6034a7bb806db551fe83fc41e02e05c64b5ae4efcba2d9b7e6ccdb86bcf23f",
+  "passed": true
+}

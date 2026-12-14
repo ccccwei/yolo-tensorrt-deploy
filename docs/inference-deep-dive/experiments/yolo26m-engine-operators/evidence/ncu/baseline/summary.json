@@ -1,0 +1,113 @@
+{
+  "bus": {
+    "input": "bus",
+    "cache_control": "none",
+    "all_layers": {
+      "kernel_count": 167,
+      "flops": 69736448000,
+      "logical_bytes": 456105368,
+      "ncu_profiled_ns": 3424064.0,
+      "dram_read_bytes": 282929152,
+      "dram_write_bytes": 191660800,
+      "dram_bytes": 474589952,
+      "layers": 154,
+      "layers_zero_dram_writes": 0
+    },
+    "seven_convs": {
+      "kernel_count": 7,
+      "flops": 10695475200,
+      "logical_bytes": 71165952,
+      "ncu_profiled_ns": 501984.0,
+      "dram_read_bytes": 42626816,
+      "dram_write_bytes": 32863872,
+      "dram_bytes": 75490688,
+      "layers": 7,
+      "layers_zero_dram_writes": 0
+    },
+    "narrow_convs": {
+      "kernel_count": 4,
+      "flops": 1887436800,
+      "logical_bytes": 16457984,
+      "ncu_profiled_ns": 143296.0,
+      "dram_read_bytes": 9910144,
+      "dram_write_bytes": 6797184,
+      "dram_bytes": 16707328,
+      "layers": 4,
+      "layers_zero_dram_writes": 0
+    }
+  },
+  "zidane": {
+    "input": "zidane",
+    "cache_control": "none",
+    "all_layers": {
+      "kernel_count": 167,
+      "flops": 69736448000,
+      "logical_bytes": 456105368,
+      "ncu_profiled_ns": 3424160.0,
+      "dram_read_bytes": 282848512,
+      "dram_write_bytes": 191259520,
+      "dram_bytes": 474108032,
+      "layers": 154,
+      "layers_zero_dram_writes": 0
+    },
+    "seven_convs": {
+      "kernel_count": 7,
+      "flops": 10695475200,
+      "logical_bytes": 71165952,
+      "ncu_profiled_ns": 501568.0,
+      "dram_read_bytes": 42516736,
+      "dram_write_bytes": 32845696,
+      "dram_bytes": 75362432,
+      "layers": 7,
+      "layers_zero_dram_writes": 0
+    },
+    "narrow_convs": {
+      "kernel_count": 4,
+      "flops": 1887436800,
+      "logical_bytes": 16457984,
+      "ncu_profiled_ns": 143584.0,
+      "dram_read_bytes": 9906304,
+      "dram_write_bytes": 6864384,
+      "dram_bytes": 16770688,
+      "layers": 4,
+      "layers_zero_dram_writes": 0
+    }
+  },
+  "cold": {
+    "input": "bus",
+    "cache_control": "all",
+    "all_layers": {
+      "kernel_count": 167,
+      "flops": 69736448000,
+      "logical_bytes": 456105368,
+      "ncu_profiled_ns": 3414752.0,
+      "dram_read_bytes": 285452288,
+      "dram_write_bytes": 87357696,
+      "dram_bytes": 372809984,
+      "layers": 154,
+      "layers_zero_dram_writes": 79
+    },
+    "seven_convs": {
+      "kernel_count": 7,
+      "flops": 10695475200,
+      "logical_bytes": 71165952,
+      "ncu_profiled_ns": 503264.0,
+      "dram_read_bytes": 42281984,
+      "dram_write_bytes": 25229312,
+      "dram_bytes": 67511296,
+      "layers": 7,
+      "layers_zero_dram_writes": 0
+    },
+    "narrow_convs": {
+      "kernel_count": 4,
+      "flops": 1887436800,
+      "logical_bytes": 16457984,
+      "ncu_profiled_ns": 142976.0,
+      "dram_read_bytes": 9916928,
+      "dram_write_bytes": 2486784,
+      "dram_bytes": 12403712,
+      "layers": 4,
+      "layers_zero_dram_writes": 0
+    }
+  }
+}

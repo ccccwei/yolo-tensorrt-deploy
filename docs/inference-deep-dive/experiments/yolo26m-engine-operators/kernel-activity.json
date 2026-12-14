@@ -1,0 +1,327 @@
+{
+  "tool": "CUDA 11.8 CUPTI_ACTIVITY_KIND_CONCURRENT_KERNEL + CUPTI_ACTIVITY_KIND_MEMCPY",
+  "device": "RTX 3060",
+  "workload": "One resident FP32 bus tensor; single stream; prewarm 24 graph launches, then four synchronized graph launches; no data transfer in capture windows",
+  "probe_sha256": "d5ea1a4de56253f9040c6dd652549831c319af7a9a096760329b8f527d57923c",
+  "input": {
+    "path": "artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+    "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+  },
+  "runs": {
+    "control": {
+      "engine_sha256": "b7cd6ed885683ed7c91a3409b2a1e59e6b99a6aecdeadaad8d133854208d262b",
+      "raw_trace": "kernel-control.tsv.gz",
+      "uncompressed_sha256": "2b384338924a15b34fd3642e9ba60532cb03acc893bd77aac81bf8101671816a",
+      "requests": [
+        {
+          "request": 1,
+          "kernels": 211,
+          "span_us": 3491.689,
+          "active_union_us": 3472.331,
+          "inter_kernel_gap_us": 19.358,
+          "sum_kernel_us": 3487.284,
+          "streams": [
+            [
+              1,
+              19
+            ]
+          ]
+        },
+        {
+          "request": 2,
+          "kernels": 211,
+          "span_us": 3493.417,
+          "active_union_us": 3474.537,
+          "inter_kernel_gap_us": 18.88,
+          "sum_kernel_us": 3488.937,
+          "streams": [
+            [
+              1,
+              19
+            ]
+          ]
+        },
+        {
+          "request": 3,
+          "kernels": 211,
+          "span_us": 3489.544,
+          "active_union_us": 3470.856,
+          "inter_kernel_gap_us": 18.688,
+          "sum_kernel_us": 3485.8,
+          "streams": [
+            [
+              1,
+              19
+            ]
+          ]
+        },
+        {
+          "request": 4,
+          "kernels": 211,
+          "span_us": 3497.641,
+          "active_union_us": 3478.539,
+          "inter_kernel_gap_us": 19.102,
+          "sum_kernel_us": 3492.554,
+          "streams": [
+            [
+              1,
+              19
+            ]
+          ]
+        }
+      ],
+      "cuda_memcpy_activity_four_requests": {},
+      "top_8_kernels": [
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable_execute_kernel_trt",
+          "calls": 28,
+          "total_us_per_request": 461.0105,
+          "median_single_call_us": 46.147
+        },
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_t1r3s3_linkable_execute_kernel_trt",
+          "calls": 8,
+          "total_us_per_request": 366.693,
+          "median_single_call_us": 183.2745
+        },
+        {
+          "name": "void CUTENSOR_NAMESPACE::permutationKernelPLC3<CUTENSOR_NAMESPACE::VectorWrite2DTensorView<(unsigned char)0, (unsigned char)1, false, 4u, float, __half, CUTENSOR_NAMESPACE::GeneralUnarySmall<float> >, CUTENSOR_NAMESPACE::VectorRead2DTensorView<(unsigned char)0, (unsigned char)1, false, 4u, float, __half, CUTENSOR_NAMESPACE::GeneralUnarySmall<float> >, CUTENSOR_NAMESPACE::ThreadLevelElementwise<CUTENSOR_NAMESPACE::ElementwiseConfig2DCommonCase<CUTENSOR_NAMESPACE::GeneralUnarySmall<float>, CUTENSOR_NAMESPACE::GeneralBinary<float>, 2, 32, 32, 128, (signed char)4, true, false, true, false, false>, float>, CUTENSOR_NAMESPACE::ElementwiseRuntimePLC3<__half, float, __half, float>::Params>(CUTENSOR_NAMESPACE::ElementwiseRuntimePLC3<__half, float, __half, float>::Params)",
+          "calls": 92,
+          "total_us_per_request": 241.8135,
+          "median_single_call_us": 7.6805
+        },
+        {
+          "name": "generatedNativePointwise",
+          "calls": 104,
+          "total_us_per_request": 229.1245,
+          "median_single_call_us": 3.856
+        },
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x128x64_stage3_warpsize2x2x1_g1_tensor16x8x16_t1r3s3_linkable_execute_kernel_trt",
+          "calls": 8,
+          "total_us_per_request": 191.70675,
+          "median_single_call_us": 95.4455
+        },
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x128x32_stage3_warpsize4x2x1_g1_tensor16x8x16_simple_t1r1s1_linkable_execute_kernel_trt",
+          "calls": 20,
+          "total_us_per_request": 185.05975,
+          "median_single_call_us": 36.866
+        },
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x64x32_stage3_warpsize4x1x1_g1_tensor16x8x16_t1r3s3_linkable_execute_kernel_trt",
+          "calls": 24,
+          "total_us_per_request": 149.4885,
+          "median_single_call_us": 18.417
+        },
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize64x128x32_stage5_warpsize2x2x1_g1_tensor16x8x16",
+          "calls": 24,
+          "total_us_per_request": 104.42175,
+          "median_single_call_us": 17.2165
+        }
+      ],
+      "families": {
+        "xmma": {
+          "calls_per_request": 104.0,
+          "mean_summed_us_per_request": 2678.3309999999983
+        },
+        "permutation": {
+          "calls_per_request": 24.0,
+          "mean_summed_us_per_request": 268.37525
+        },
+        "resize": {
+          "calls_per_request": 2.0,
+          "mean_summed_us_per_request": 28.85775
+        },
+        "generic_reformat": {
+          "calls_per_request": 13.0,
+          "mean_summed_us_per_request": 35.93150000000001
+        },
+        "native_pointwise": {
+          "calls_per_request": 26.0,
+          "mean_summed_us_per_request": 229.1245
+        }
+      }
+    },
+    "fused": {
+      "engine_sha256": "3970e2da9e2672eeb6b115910c2c1cf56fb86b4b4bd91cd3d4565a6f0e42a2e9",
+      "raw_trace": "kernel-fused.tsv.gz",
+      "uncompressed_sha256": "0083fb63784eb6e69bfe9f423ac3e63ec6746f8972cae1a9982626b1ba775bbb",
+      "requests": [
+        {
+          "request": 1,
+          "kernels": 203,
+          "span_us": 3497.097,
+          "active_union_us": 3480.234,
+          "inter_kernel_gap_us": 16.863,
+          "sum_kernel_us": 3493.836,
+          "streams": [
+            [
+              1,
+              43
+            ]
+          ]
+        },
+        {
+          "request": 2,
+          "kernels": 203,
+          "span_us": 3494.825,
+          "active_union_us": 3477.794,
+          "inter_kernel_gap_us": 17.031,
+          "sum_kernel_us": 3491.045,
+          "streams": [
+            [
+              1,
+              43
+            ]
+          ]
+        },
+        {
+          "request": 3,
+          "kernels": 203,
+          "span_us": 3493.353,
+          "active_union_us": 3476.101,
+          "inter_kernel_gap_us": 17.252,
+          "sum_kernel_us": 3488.901,
+          "streams": [
+            [
+              1,
+              43
+            ]
+          ]
+        },
+        {
+          "request": 4,
+          "kernels": 203,
+          "span_us": 3495.496,
+          "active_union_us": 3478.44,
+          "inter_kernel_gap_us": 17.056,
+          "sum_kernel_us": 3492.198,
+          "streams": [
+            [
+              1,
+              43
+            ]
+          ]
+        }
+      ],
+      "cuda_memcpy_activity_four_requests": {},
+      "top_8_kernels": [
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_linkable_execute_kernel_trt",
+          "calls": 24,
+          "total_us_per_request": 372.5495,
+          "median_single_call_us": 41.6345
+        },
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x256x32_stage3_warpsize2x4x1_g1_tensor16x8x16_t1r3s3_linkable_execute_kernel_trt",
+          "calls": 8,
+          "total_us_per_request": 366.5815,
+          "median_single_call_us": 182.923
+        },
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x128x32_stage3_warpsize4x2x1_g1_tensor16x8x16_simple_t1r1s1_linkable_execute_kernel_trt",
+          "calls": 28,
+          "total_us_per_request": 310.2485,
+          "median_single_call_us": 37.026
+        },
+        {
+          "name": "generatedNativePointwise",
+          "calls": 104,
+          "total_us_per_request": 230.383,
+          "median_single_call_us": 3.9045
+        },
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x128x64_stage3_warpsize2x2x1_g1_tensor16x8x16_t1r3s3_linkable_execute_kernel_trt",
+          "calls": 8,
+          "total_us_per_request": 191.81075,
+          "median_single_call_us": 95.397
+        },
+        {
+          "name": "void CUTENSOR_NAMESPACE::permutationKernelPLC3<CUTENSOR_NAMESPACE::VectorWrite2DTensorView<(unsigned char)0, (unsigned char)1, false, 4u, float, __half, CUTENSOR_NAMESPACE::GeneralUnarySmall<float> >, CUTENSOR_NAMESPACE::VectorRead2DTensorView<(unsigned char)0, (unsigned char)1, false, 4u, float, __half, CUTENSOR_NAMESPACE::GeneralUnarySmall<float> >, CUTENSOR_NAMESPACE::ThreadLevelElementwise<CUTENSOR_NAMESPACE::ElementwiseConfig2DCommonCase<CUTENSOR_NAMESPACE::GeneralUnarySmall<float>, CUTENSOR_NAMESPACE::GeneralBinary<float>, 2, 32, 32, 128, (signed char)4, true, false, true, false, false>, float>, CUTENSOR_NAMESPACE::ElementwiseRuntimePLC3<__half, float, __half, float>::Params>(CUTENSOR_NAMESPACE::ElementwiseRuntimePLC3<__half, float, __half, float>::Params)",
+          "calls": 84,
+          "total_us_per_request": 188.2265,
+          "median_single_call_us": 7.264
+        },
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x64x32_stage3_warpsize4x1x1_g1_tensor16x8x16_t1r3s3_linkable_execute_kernel_trt",
+          "calls": 24,
+          "total_us_per_request": 149.7685,
+          "median_single_call_us": 18.241
+        },
+        {
+          "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize64x128x32_stage5_warpsize2x2x1_g1_tensor16x8x16",
+          "calls": 24,
+          "total_us_per_request": 105.05375,
+          "median_single_call_us": 17.5525
+        }
+      ],
+      "families": {
+        "xmma": {
+          "calls_per_request": 104.0,
+          "mean_summed_us_per_request": 2678.5429999999997
+        },
+        "permutation": {
+          "calls_per_request": 22.0,
+          "mean_summed_us_per_request": 214.81199999999998
+        },
+        "resize": {
+          "calls_per_request": 2.0,
+          "mean_summed_us_per_request": 80.3085
+        },
+        "generic_reformat": {
+          "calls_per_request": 12.0,
+          "mean_summed_us_per_request": 34.113749999999996
+        },
+        "native_pointwise": {
+          "calls_per_request": 26.0,
+          "mean_summed_us_per_request": 230.383
+        }
+      },
+      "plugin_sha256": "3d2e8bf60428d0c322e0cd67fd79f082487d10bd386d9966590e6cbed4eb9d17",
+      "plugin_shapes": [
+        {
+          "coarse_side": 20,
+          "calls": 4,
+          "mean_us": 15.305,
+          "logical_bytes": 5324800,
+          "effective_GBps": 347.9124469127736,
+          "grid": [
+            400,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "registers_per_thread": 30,
+          "static_shared_bytes": 0,
+          "dynamic_shared_bytes": 0
+        },
+        {
+          "coarse_side": 40,
+          "calls": 4,
+          "mean_us": 65.0035,
+          "logical_bytes": 21299200,
+          "effective_GBps": 327.66235664233466,
+          "grid": [
+            1600,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "registers_per_thread": 30,
+          "static_shared_bytes": 0,
+          "dynamic_shared_bytes": 0
+        }
+      ]
+    }
+  }
+}

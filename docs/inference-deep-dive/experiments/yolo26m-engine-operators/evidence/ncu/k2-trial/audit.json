@@ -1,0 +1,20 @@
+{
+  "requested": {
+    "2": "next"
+  },
+  "forced": {
+    "2": "0xceace74c60263a32"
+  },
+  "changed": {},
+  "errors": [
+    "Layer count or bindings changed",
+    "K2: did not verify selector choice"
+  ],
+  "source_sha256": {
+    "fast.engine": "cf4b88afcf65f60978f388a5f252b989027dece9e2c8dde842b1b658f02376c2",
+    "optimized.onnx": "2e76c10a2150d0c6a8e9a20b0d15a92fd1a36b762cd0a429339543ac2abbbbef",
+    "libyolo.so": "35f953a2a41cf1e7ffcc43092838f996fd8de2f73f64fac6c3487fa5e753bc60",
+    "fast.layers.json": "6bea12beea79b0a36523cfb3ff9c28ba055537df56e686460e36a197472ab37c"
+  },
+  "trial_sha256": "3731b45449e5bb59f63a2732f039f68666d3affc7cfb1c24cf5db699d5a8cc3c"
+}

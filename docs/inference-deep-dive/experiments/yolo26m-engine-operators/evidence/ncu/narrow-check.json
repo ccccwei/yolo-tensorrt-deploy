@@ -1,0 +1,119 @@
+{
+  "tensorrt": "8.6.1",
+  "numpy": "2.2.6",
+  "samples": 4,
+  "seed": 23,
+  "distribution": "standard normal cast to FP16, reset RNG per layer and engine",
+  "sha256": {
+    "artifacts/yolo26m-sub3/selected/optimized.onnx": "2e76c10a2150d0c6a8e9a20b0d15a92fd1a36b762cd0a429339543ac2abbbbef",
+    "artifacts/yolo26m-sub3/selected/fast.layers.json": "6bea12beea79b0a36523cfb3ff9c28ba055537df56e686460e36a197472ab37c",
+    "artifacts/yolo26m-sub3/selected/fast.cache": "0fd2a4aac5cb46586ba54ab1f3122133a503de10ef7bee6d4d71dc8a1989b5ba",
+    "artifacts/yolo26m-roofline/narrow.onnx": "fb80bf54f4fed9e7269dd645b613b96f569c715f879ca91ed948521b2e59d3a0",
+    "artifacts/yolo26m-roofline/libcombined.so": "f0d389d77543206fd39d0e423fdfbe042b7c286d4b6af8f3ff0f5970b5e80b68"
+  },
+  "layers": [
+    {
+      "values": 3276800,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "437b897eb8f4ded4e02056a6ac4812b6f4b31d21d6f8c8aa6cb5dd90bc4e86e9",
+      "candidate_sha256": "437b897eb8f4ded4e02056a6ac4812b6f4b31d21d6f8c8aa6cb5dd90bc4e86e9",
+      "kernel": 6,
+      "conv": "/model.2/m.0/m/m.0/cv1/conv/Conv",
+      "inputs": [
+        "/model.2/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.2/m.0/m/m.0/cv1/act/Mul_output_0",
+      "expected_tactic": "0xecff17b04e8a0aaf",
+      "actual_tactic": "0xecff17b04e8a0aaf",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 3276800,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "c135541e38dfc4fcde8531550d520bf67ff552bf137e07534153c8779adb27b4",
+      "candidate_sha256": "c135541e38dfc4fcde8531550d520bf67ff552bf137e07534153c8779adb27b4",
+      "kernel": 7,
+      "conv": "/model.2/m.0/m/m.0/cv2/conv/Conv",
+      "inputs": [
+        "/model.2/m.0/m/m.0/cv1/act/Mul_output_0",
+        "/model.2/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.2/m.0/m/m.0/Add_output_0",
+      "expected_tactic": "0x3e7eb35b91b9fa63",
+      "actual_tactic": "0x3e7eb35b91b9fa63",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 3276800,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "877d6dcd2012b465b6df86f394c2de4e4bd0f10cbc523cebb3b2c89b360388df",
+      "candidate_sha256": "877d6dcd2012b465b6df86f394c2de4e4bd0f10cbc523cebb3b2c89b360388df",
+      "kernel": 8,
+      "conv": "/model.2/m.0/m/m.1/cv1/conv/Conv",
+      "inputs": [
+        "/model.2/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.2/m.0/m/m.1/cv1/act/Mul_output_0",
+      "expected_tactic": "0xecff17b04e8a0aaf",
+      "actual_tactic": "0xecff17b04e8a0aaf",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 3276800,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "3b9bd7737ed103f3b8f33ec2fd8906956e08e1a7d3344ba1b4795fef0f0fe15d",
+      "candidate_sha256": "3b9bd7737ed103f3b8f33ec2fd8906956e08e1a7d3344ba1b4795fef0f0fe15d",
+      "kernel": 9,
+      "conv": "/model.2/m.0/m/m.1/cv2/conv/Conv",
+      "inputs": [
+        "/model.2/m.0/m/m.1/cv1/act/Mul_output_0",
+        "/model.2/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.2/m.0/m/m.1/Add_output_0",
+      "expected_tactic": "0x3e7eb35b91b9fa63",
+      "actual_tactic": "0x3e7eb35b91b9fa63",
+      "tactic_match": true,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

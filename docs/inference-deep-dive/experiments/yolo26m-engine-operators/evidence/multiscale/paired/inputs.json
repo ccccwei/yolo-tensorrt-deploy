@@ -1,0 +1,48 @@
+{
+  "engines": {
+    "previous": {
+      "path": "artifacts/yolo26m-projections/selected/optimized.engine",
+      "sha256": "18cff540f5ae3fecb2675f6a8e3011b17ea434ca4bcd6e5bd210a4364ff3a23a"
+    },
+    "branches": {
+      "path": "artifacts/yolo26m-fusion/engines/all.engine",
+      "sha256": "63ef0e55ee640226dd7341e1c5dfcf94ab0478d5c802d59f1dba4cf8253d4500"
+    },
+    "conv": {
+      "path": "artifacts/yolo26m-fusion/engines/full2.engine",
+      "sha256": "68dd9385ebf35a3bac4391dadc9cbabc55e4a2d11cca89ebc78aa5f7cf09b81a"
+    },
+    "fused": {
+      "path": "artifacts/yolo26m-fusion/engines/soft.engine",
+      "sha256": "8ea7adea4aa3607023ebf14a207048916482f98b83e380f839576ba3734b6fb5"
+    }
+  },
+  "plugins": {
+    "previous": {
+      "path": "artifacts/yolo26m-projections/selected/libprojections.so",
+      "sha256": "838ff5df699cb44dd8b476bc3a88f1bf7d2210cecc88f388c7c7d25694301ee7"
+    },
+    "branches": {
+      "path": "artifacts/yolo26m-fusion/libtuned.so",
+      "sha256": "ce9d6f774ae6066432180d92139936ddea39bf691e4326c437d5f3559166d575"
+    },
+    "conv": {
+      "path": "artifacts/yolo26m-fusion/libtuned.so",
+      "sha256": "ce9d6f774ae6066432180d92139936ddea39bf691e4326c437d5f3559166d575"
+    },
+    "fused": {
+      "path": "artifacts/yolo26m-fusion/libtuned.so",
+      "sha256": "ce9d6f774ae6066432180d92139936ddea39bf691e4326c437d5f3559166d575"
+    }
+  },
+  "tensors": {
+    "bus": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+      "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+    },
+    "zidane": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+      "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+    }
+  }
+}

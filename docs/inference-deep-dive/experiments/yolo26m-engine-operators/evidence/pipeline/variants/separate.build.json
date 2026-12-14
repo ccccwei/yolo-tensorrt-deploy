@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/usr/local/TensorRT/bin/trtexec",
+    "--onnx=artifacts/yolo26m-pipeline/separate.onnx",
+    "--saveEngine=artifacts/yolo26m-pipeline/variants/separate.engine",
+    "--fp16",
+    "--memPoolSize=workspace:1024",
+    "--skipInference",
+    "--profilingVerbosity=detailed",
+    "--builderOptimizationLevel=3",
+    "--timingCacheFile=artifacts/yolo26m-pipeline/variants/separate.cache",
+    "--exportLayerInfo=artifacts/yolo26m-pipeline/variants/separate.layers.json",
+    "--staticPlugins=artifacts/yolo26m-pipeline/pipeline.so"
+  ],
+  "onnx_sha256": "2909283ffd79314d0116f81f784dfa46daac16f6ba6a1a1062bd3f90293483ee",
+  "seed_sha256": "74d382da776509eaf036ca3caf1ffafb0ebd5eaaa4e3eb1530fa9133b7e43049",
+  "plugin_sha256": "b4929eeaaefa91b915d3c30079658b175fa14771d5a1959a2f4b99d9d3f1c5ce",
+  "wall_s": 13.490447282005334,
+  "returncode": 0,
+  "engine_sha256": "88ed490abdac83ae138e4357754d3fa1232a8d3b0b1f7fa36d0fc9be46f2d905"
+}

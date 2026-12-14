@@ -1,0 +1,103 @@
+
+Fatbin elf code:
+================
+arch = sm_86
+code version = [1,7]
+host = linux
+compile_size = 64bit
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin elf code:
+================
+arch = sm_86
+code version = [1,7]
+host = linux
+compile_size = 64bit
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function yolo_attention::pack(__half const*, __half*, __half*, __half*, __half*):
+  REG:28 STACK:0 SHARED:2176 LOCAL:0 CONSTANT[0]:392 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_86
+code version = [7,8]
+host = linux
+compile_size = 64bit
+compressed
+
+Fatbin elf code:
+================
+arch = sm_86
+code version = [1,7]
+host = linux
+compile_size = 64bit
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function yolo_stem::rgbStem(float const*, uint2 const*, __half*):
+  REG:44 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_86
+code version = [7,8]
+host = linux
+compile_size = 64bit
+compressed
+
+Fatbin elf code:
+================
+arch = sm_86
+code version = [1,7]
+host = linux
+compile_size = 64bit
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function void yolo_depthwise::depthwise<512, 20>(__half2 const*, __half2 const*, __half2*):
+  REG:40 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function void yolo_depthwise::depthwise<256, 20>(__half2 const*, __half2 const*, __half2*):
+  REG:40 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function void yolo_depthwise::depthwise<512, 40>(__half2 const*, __half2 const*, __half2*):
+  REG:40 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function void yolo_depthwise::depthwise<256, 40>(__half2 const*, __half2 const*, __half2*):
+  REG:40 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function void yolo_depthwise::depthwise<256, 80>(__half2 const*, __half2 const*, __half2*):
+  REG:40 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_86
+code version = [7,8]
+host = linux
+compile_size = 64bit
+compressed
+
+Fatbin elf code:
+================
+arch = sm_86
+code version = [1,7]
+host = linux
+compile_size = 64bit
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function yolo_sppf::sppf(yolo_sppf::Four const*, yolo_sppf::Four*):
+  REG:18 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_86
+code version = [7,8]
+host = linux
+compile_size = 64bit
+compressed

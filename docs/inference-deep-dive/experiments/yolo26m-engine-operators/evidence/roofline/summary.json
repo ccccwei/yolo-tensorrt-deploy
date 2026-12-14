@@ -1,0 +1,208 @@
+{
+  "profile_iters": 802,
+  "calibration": {
+    "copy_uint4": {
+      "median": 332.56453886,
+      "low": 332.49039039,
+      "high": 332.64365884
+    },
+    "gemm_fp16_acc16": {
+      "median": 45.32441892,
+      "low": 44.62859992,
+      "high": 45.97776824
+    },
+    "gemm_fp16_acc32": {
+      "median": 23.75850387,
+      "low": 23.28324566,
+      "high": 25.25797542
+    }
+  },
+  "nominal_tflops": 50.950144,
+  "nominal_GBs": 360.048,
+  "empirical_ridge_flop_per_byte": 136.28758819376185,
+  "traces": {
+    "graph-bus": {
+      "requests": 32,
+      "median_span_us": 3119.0235000000002,
+      "median_gap_us": 15.072,
+      "mean_span_us": 3095.83878125,
+      "mean_gap_us": 14.94575
+    },
+    "graph-zidane": {
+      "requests": 32,
+      "median_span_us": 3113.183,
+      "median_gap_us": 14.401499999999999,
+      "mean_span_us": 3113.13271875,
+      "mean_gap_us": 14.391
+    },
+    "enqueue-bus": {
+      "requests": 32,
+      "median_span_us": 3227.593,
+      "median_gap_us": 110.0415,
+      "mean_span_us": 3311.6121875,
+      "mean_gap_us": 113.5410625
+    },
+    "enqueue-zidane": {
+      "requests": 32,
+      "median_span_us": 3241.242,
+      "median_gap_us": 109.9145,
+      "mean_span_us": 3326.51684375,
+      "mean_gap_us": 113.8555625
+    }
+  },
+  "all_layers": {
+    "layers": 154,
+    "flops": 69736448000,
+    "logical_bytes": 456105368,
+    "trace_us": 3101.884293,
+    "profile_us": 3279.20051,
+    "nominal_us": 1815.584387,
+    "reference_us": 2012.848046
+  },
+  "groups": {
+    "YoloRgbStem": {
+      "layers": 1,
+      "flops": 353894400,
+      "logical_bytes": 18028672,
+      "trace_us": 57.947094,
+      "profile_us": 59.6081,
+      "nominal_us": 50.072968,
+      "reference_us": 54.211047
+    },
+    "Conv3x3": {
+      "layers": 44,
+      "flops": 40495104000,
+      "logical_bytes": 133843968,
+      "trace_us": 1386.662892,
+      "profile_us": 1411.10412,
+      "nominal_us": 807.050972,
+      "reference_us": 905.943619
+    },
+    "Conv1x1": {
+      "layers": 54,
+      "flops": 28555059200,
+      "logical_bytes": 203650168,
+      "trace_us": 1191.792059,
+      "profile_us": 1253.19567,
+      "nominal_us": 679.101698,
+      "reference_us": 750.248144
+    },
+    "PointWiseV2": {
+      "layers": 17,
+      "flops": 0,
+      "logical_bytes": 20275200,
+      "trace_us": 88.988828,
+      "profile_us": 115.87938,
+      "nominal_us": 56.31249,
+      "reference_us": 60.96621
+    },
+    "Reformat": {
+      "layers": 20,
+      "flops": 0,
+      "logical_bytes": 34816000,
+      "trace_us": 131.483391,
+      "profile_us": 167.84296,
+      "nominal_us": 96.698216,
+      "reference_us": 104.689455
+    },
+    "YoloSppfHWC8": {
+      "layers": 1,
+      "flops": 0,
+      "logical_bytes": 1024000,
+      "trace_us": 21.745172,
+      "profile_us": 22.1581,
+      "nominal_us": 2.844065,
+      "reference_us": 3.079102
+    },
+    "YoloQkvPackHWC8": {
+      "layers": 2,
+      "flops": 0,
+      "logical_bytes": 2048000,
+      "trace_us": 6.069984,
+      "profile_us": 9.2586,
+      "nominal_us": 5.68813,
+      "reference_us": 6.158204
+    },
+    "CaskGemmMatrixMultiply": {
+      "layers": 4,
+      "flops": 245760000,
+      "logical_bytes": 6348800,
+      "trace_us": 24.813843,
+      "profile_us": 30.8855,
+      "nominal_us": 17.633206,
+      "reference_us": 19.09043
+    },
+    "CaskSoftMaxV2": {
+      "layers": 2,
+      "flops": 0,
+      "logical_bytes": 5120000,
+      "trace_us": 37.46714,
+      "profile_us": 37.2847,
+      "nominal_us": 14.220326,
+      "reference_us": 15.395508
+    },
+    "Resize": {
+      "layers": 2,
+      "flops": 0,
+      "logical_bytes": 10240000,
+      "trace_us": 28.645938,
+      "profile_us": 31.27701,
+      "nominal_us": 28.440652,
+      "reference_us": 30.791016
+    },
+    "YoloDwSilu": {
+      "layers": 6,
+      "flops": 86630400,
+      "logical_bytes": 19292160,
+      "trace_us": 68.075577,
+      "profile_us": 77.11187,
+      "nominal_us": 53.582189,
+      "reference_us": 58.010274
+    },
+    "Myelin": {
+      "layers": 1,
+      "flops": 0,
+      "logical_bytes": 1418400,
+      "trace_us": 58.192375,
+      "profile_us": 63.5945,
+      "nominal_us": 3.939475,
+      "reference_us": 4.265037
+    }
+  },
+  "by_reference_side": {
+    "compute": {
+      "layers": 60,
+      "flops": 58002636800,
+      "logical_bytes": 212293504,
+      "trace_us": 1903.028766,
+      "profile_us": 1934.29472,
+      "nominal_us": 1138.4195,
+      "reference_us": 1279.72158
+    },
+    "traffic": {
+      "layers": 49,
+      "flops": 11733811200,
+      "logical_bytes": 168870264,
+      "trace_us": 826.262699,
+      "profile_us": 897.61054,
+      "nominal_us": 469.021533,
+      "reference_us": 507.781934
+    },
+    "unpriced_math": {
+      "layers": 45,
+      "flops": 0,
+      "logical_bytes": 74941600,
+      "trace_us": 372.592828,
+      "profile_us": 447.29525,
+      "nominal_us": 208.143354,
+      "reference_us": 225.344532
+    }
+  },
+  "limits": {
+    "registers|shared_memory": 21,
+    "shared_memory": 80,
+    "warps": 42,
+    "warps|registers": 18,
+    "registers": 6
+  }
+}

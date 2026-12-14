@@ -1,0 +1,48 @@
+{
+  "engines": {
+    "fast": {
+      "path": "artifacts/yolo26m-sub3/selected/fast.engine",
+      "sha256": "cf4b88afcf65f60978f388a5f252b989027dece9e2c8dde842b1b658f02376c2"
+    },
+    "wide": {
+      "path": "artifacts/yolo26m-sub3/selected/fast.engine",
+      "sha256": "cf4b88afcf65f60978f388a5f252b989027dece9e2c8dde842b1b658f02376c2"
+    },
+    "narrow": {
+      "path": "artifacts/yolo26m-roofline/narrow-base.engine",
+      "sha256": "644fb2578746117e7ee967beb7db1c77d7aba24ffed36db3b489a0d9a39f7f91"
+    },
+    "combo": {
+      "path": "artifacts/yolo26m-roofline/narrow-base.engine",
+      "sha256": "644fb2578746117e7ee967beb7db1c77d7aba24ffed36db3b489a0d9a39f7f91"
+    }
+  },
+  "plugins": {
+    "fast": {
+      "path": "artifacts/yolo26m-sub3/selected/libyolo.so",
+      "sha256": "35f953a2a41cf1e7ffcc43092838f996fd8de2f73f64fac6c3487fa5e753bc60"
+    },
+    "wide": {
+      "path": "artifacts/yolo26m-roofline/libwide.so",
+      "sha256": "bfdc597f0872feeb5946e514c039d9fa59600c58dec2d694f8c0ded57133c581"
+    },
+    "narrow": {
+      "path": "artifacts/yolo26m-roofline/libnarrow1.so",
+      "sha256": "105ea412b989a60b74b026945af9d0e761249c2c77487cced7db8ccada9b3b21"
+    },
+    "combo": {
+      "path": "artifacts/yolo26m-roofline/libcombined.so",
+      "sha256": "f0d389d77543206fd39d0e423fdfbe042b7c286d4b6af8f3ff0f5970b5e80b68"
+    }
+  },
+  "tensors": {
+    "bus": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+      "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+    },
+    "zidane": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+      "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+    }
+  }
+}

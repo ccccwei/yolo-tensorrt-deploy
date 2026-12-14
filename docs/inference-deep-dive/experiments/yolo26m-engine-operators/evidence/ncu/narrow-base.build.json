@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/usr/local/TensorRT/bin/trtexec",
+    "--onnx=artifacts/yolo26m-roofline/narrow.onnx",
+    "--saveEngine=artifacts/yolo26m-roofline/narrow-base.engine",
+    "--fp16",
+    "--memPoolSize=workspace:1024",
+    "--skipInference",
+    "--profilingVerbosity=detailed",
+    "--builderOptimizationLevel=3",
+    "--timingCacheFile=artifacts/yolo26m-roofline/narrow-base.cache",
+    "--exportLayerInfo=artifacts/yolo26m-roofline/narrow-base.layers.json",
+    "--staticPlugins=artifacts/yolo26m-roofline/libnarrow.so"
+  ],
+  "onnx_sha256": "fb80bf54f4fed9e7269dd645b613b96f569c715f879ca91ed948521b2e59d3a0",
+  "seed_sha256": "0fd2a4aac5cb46586ba54ab1f3122133a503de10ef7bee6d4d71dc8a1989b5ba",
+  "plugin_sha256": "d9603b805b6dfbfe4ada0aa24de7b0ffdde9f3e5fb5df6267e8f27ba175c20a0",
+  "wall_s": 18.803954827977577,
+  "returncode": 0,
+  "engine_sha256": "644fb2578746117e7ee967beb7db1c77d7aba24ffed36db3b489a0d9a39f7f91"
+}

@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/usr/local/TensorRT/bin/trtexec",
+    "--onnx=artifacts/yolo26m-projections/pexit.onnx",
+    "--saveEngine=artifacts/yolo26m-projections/engines/pexit.engine",
+    "--fp16",
+    "--memPoolSize=workspace:1024",
+    "--skipInference",
+    "--profilingVerbosity=detailed",
+    "--builderOptimizationLevel=3",
+    "--timingCacheFile=artifacts/yolo26m-projections/engines/pexit.cache",
+    "--exportLayerInfo=artifacts/yolo26m-projections/engines/pexit.layers.json",
+    "--staticPlugins=artifacts/yolo26m-projections/libtail.so"
+  ],
+  "onnx_sha256": "83d7064edaa767fbb0cfa5791b16a99f5dc0b48b6a39aaa0c0874caa1ba622f9",
+  "seed_sha256": "fcdff536944e9344931114714e3725ea05ef1168a60e25e2ffead9cd64a8cd1c",
+  "plugin_sha256": "838ff5df699cb44dd8b476bc3a88f1bf7d2210cecc88f388c7c7d25694301ee7",
+  "wall_s": 15.8831838540209,
+  "returncode": 0,
+  "engine_sha256": "9983c4e34018f6b59e0966ff41ad9ecac728674d58008b5b8f5df064d69fb5e5"
+}

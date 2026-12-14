@@ -1,0 +1,164 @@
+{
+  "seed": 23,
+  "tensorrt": "8.6.1",
+  "numpy": "2.2.6",
+  "samples": [
+    {
+      "input_sha256": {
+        "/model.2/cv1/act/Mul_output_0": "dac958efbe686b036081b134b55313df674d68a4530b6b1b9a6b7310d4d76922",
+        "/model.2/m.0/m/m.1/Add_output_0": "5490134e7ae30f162f4b79e56479e40d911d11f37027d72809b08dfef84e7736",
+        "/model.2/m.0/cv2/act/Mul_output_0": "97f0abe234dd1ad865365a87e8ef7debc8c269c539023ee8d483e3e87a24e6ae"
+      },
+      "outputs": {
+        "/model.2/cv2/act/Mul_output_0": {
+          "values": 6553600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "06f1ea7be0ccd59cf66b5a5461c16ac89509ea2270be5acc9c24116353eb94d0",
+          "candidate_sha256": "06f1ea7be0ccd59cf66b5a5461c16ac89509ea2270be5acc9c24116353eb94d0"
+        }
+      }
+    },
+    {
+      "input_sha256": {
+        "/model.2/cv1/act/Mul_output_0": "c512d93609d52bf4cbe846a2b454d98c9a974ef342d6e12668cfa63aad4e9fa6",
+        "/model.2/m.0/m/m.1/Add_output_0": "d5fe1ffd57e04be2109e0db0065b58b30db736092b83e1421faed41dcae8929e",
+        "/model.2/m.0/cv2/act/Mul_output_0": "a31de32524d33c9fe6818832a90d13c615f4464b28b6c352fff5e7ad4375bc42"
+      },
+      "outputs": {
+        "/model.2/cv2/act/Mul_output_0": {
+          "values": 6553600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "12d6e710674ddaa040772fa2a6cb12fe3eab5aa2b5d13be39f99e7e7cb10362f",
+          "candidate_sha256": "12d6e710674ddaa040772fa2a6cb12fe3eab5aa2b5d13be39f99e7e7cb10362f"
+        }
+      }
+    },
+    {
+      "input_sha256": {
+        "/model.2/cv1/act/Mul_output_0": "60d198164a2158bf6ce1d013b864ace912ebe9305264eca714b192030522ed14",
+        "/model.2/m.0/m/m.1/Add_output_0": "b661e599efe7fc31b5681d2f63641fdde18b642a909cc0e6363bd3ba0e826857",
+        "/model.2/m.0/cv2/act/Mul_output_0": "87ba653e23c8739f9f1f871975d1ec66b806f8117e90b34a9aa55dfe50d186ab"
+      },
+      "outputs": {
+        "/model.2/cv2/act/Mul_output_0": {
+          "values": 6553600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "6b40ca222a75ad922e4a840eed45a508b833a8369991dbb00c298ccbc44bc6e9",
+          "candidate_sha256": "6b40ca222a75ad922e4a840eed45a508b833a8369991dbb00c298ccbc44bc6e9"
+        }
+      }
+    },
+    {
+      "input_sha256": {
+        "/model.2/cv1/act/Mul_output_0": "7019aa97d317849b32309df5bdf7be26842063eef4869712da4dbbfc9081e777",
+        "/model.2/m.0/m/m.1/Add_output_0": "532fc75ac0f78c84cc7b3314e41eaac61bc27fcf9f453f6ea395c3e4d5d18e20",
+        "/model.2/m.0/cv2/act/Mul_output_0": "282aa8c273b07aac66c480ea2b1037538671e9c244d788684c1e6a0344c5e102"
+      },
+      "outputs": {
+        "/model.2/cv2/act/Mul_output_0": {
+          "values": 6553600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "max_abs_finite": 0.0,
+          "control_sha256": "bdb6c4f18261b49fa515e2057547bb9481b6ec947a52174be6e8842fd15b7629",
+          "candidate_sha256": "bdb6c4f18261b49fa515e2057547bb9481b6ec947a52174be6e8842fd15b7629"
+        }
+      }
+    }
+  ],
+  "distribution": "FP32 standard normal cast to FP16 HWC8",
+  "dimensions": {
+    "/model.2/cv1/act/Mul_output_0": [
+      1,
+      128,
+      160,
+      160
+    ],
+    "/model.2/m.0/m/m.1/Add_output_0": [
+      1,
+      32,
+      160,
+      160
+    ],
+    "/model.2/m.0/cv2/act/Mul_output_0": [
+      1,
+      32,
+      160,
+      160
+    ],
+    "/model.2/cv2/act/Mul_output_0": [
+      1,
+      256,
+      160,
+      160
+    ]
+  },
+  "sha256": {
+    "artifacts/yolo26m-fusion/selected/optimized.onnx": "decf9b0ca152d6b534cde87e440c894ddea6c98ef725d05263ba889583d27138",
+    "artifacts/yolo26m-pipeline/final.onnx": "fa6034a7bb806db551fe83fc41e02e05c64b5ae4efcba2d9b7e6ccdb86bcf23f",
+    "artifacts/yolo26m-pipeline/pipeline.so": "b4929eeaaefa91b915d3c30079658b175fa14771d5a1959a2f4b99d9d3f1c5ce"
+  },
+  "values": 26214400,
+  "nonfinite_pairs": 0,
+  "bitwise_mismatched_values": 0,
+  "old": [
+    {
+      "Name": "/model.2/m.0/cv3/projection_coefficients",
+      "LayerType": "Constant",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": null
+    },
+    {
+      "Name": "/model.2/m.0/cv3/Projection",
+      "LayerType": "PluginV2",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": "YoloProjection"
+    },
+    {
+      "Name": "/model.2/cv2/projection_coefficients",
+      "LayerType": "Constant",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": null
+    },
+    {
+      "Name": "/model.2/cv2/Projection",
+      "LayerType": "PluginV2",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": "YoloProjection"
+    }
+  ],
+  "new": [
+    {
+      "Name": "/model.2/m.0/cv3/projection_coefficients",
+      "LayerType": "Constant",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": null
+    },
+    {
+      "Name": "/model.2/cv2/projection_coefficients",
+      "LayerType": "Constant",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": null
+    },
+    {
+      "Name": "/model.2/Exit160",
+      "LayerType": "PluginV2",
+      "TacticName": null,
+      "TacticValue": "0x0000000000000000",
+      "PluginType": "YoloExit160"
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/usr/local/TensorRT/bin/trtexec",
+    "--onnx=artifacts/yolo26m-projections/psplit.onnx",
+    "--saveEngine=artifacts/yolo26m-projections/engines/psplit.engine",
+    "--fp16",
+    "--memPoolSize=workspace:1024",
+    "--skipInference",
+    "--profilingVerbosity=detailed",
+    "--builderOptimizationLevel=3",
+    "--timingCacheFile=artifacts/yolo26m-projections/engines/psplit.cache",
+    "--exportLayerInfo=artifacts/yolo26m-projections/engines/psplit.layers.json",
+    "--staticPlugins=artifacts/yolo26m-projections/libp.so"
+  ],
+  "onnx_sha256": "957c7931026ba6036d37e404c7e7005d1cec7551d72dc4d17d082324d74865e7",
+  "seed_sha256": "fcdff536944e9344931114714e3725ea05ef1168a60e25e2ffead9cd64a8cd1c",
+  "plugin_sha256": "1142a8db2f126527b421a0e870a67a23cd175e1cbefc4a70278d06bffa2c7fe7",
+  "wall_s": 16.79215088300407,
+  "returncode": 0,
+  "engine_sha256": "9563880380353616c3623504f5c08f29f2dcec2a7982e8a1e78743f4a1a29479"
+}

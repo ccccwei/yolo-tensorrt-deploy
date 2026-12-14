@@ -1,0 +1,130 @@
+{
+  "final-measure": {
+    "engines": {
+      "control": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/yolo26m-2026-10-15/engines/control.engine",
+        "sha256": "b7cd6ed885683ed7c91a3409b2a1e59e6b99a6aecdeadaad8d133854208d262b"
+      },
+      "grouped": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/yolo26m-2026-10-15/engines/grouped.engine",
+        "sha256": "a3eabc58810b1fd1819d9aa00096b631f8d457d36a3dca56a3e2435fbb2c16d0"
+      },
+      "defer_fold_group": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/defer_fold_group.engine",
+        "sha256": "721ad95e15a26ed4d0d7480a99c02c26f8617f0bfc15b1bb145a6b45c798a01e"
+      },
+      "stem_stack": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/stem_stack.engine",
+        "sha256": "518d78eddef7b768757ab725f1b0a25347d8bb5de526946005b24f5d63c74767"
+      }
+    },
+    "plugins": {},
+    "tensors": {
+      "bus": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+        "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+      },
+      "zidane": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+        "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+      }
+    }
+  },
+  "fold-measure": {
+    "engines": {
+      "control": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/yolo26m-2026-10-15/engines/control.engine",
+        "sha256": "b7cd6ed885683ed7c91a3409b2a1e59e6b99a6aecdeadaad8d133854208d262b"
+      },
+      "fold": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/fold.engine",
+        "sha256": "0e8de9af7b3d3ad1cc657fbe864d5b990572dc3eb9ef7043d8ef8ea2ff938088"
+      },
+      "combined": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/combined.engine",
+        "sha256": "c38e58ed1024c4323da5fc082a37db82334140515d093f11bbc5c9d84e33c921"
+      },
+      "foldgroup": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/foldgroup.engine",
+        "sha256": "c168bccaf4931cf39c554528c1b6101234cc714d54993dc94c7184af48b71cec"
+      }
+    },
+    "plugins": {
+      "combined": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/neck-fusion/libresize_concat.so",
+        "sha256": "3d2e8bf60428d0c322e0cd67fd79f082487d10bd386d9966590e6cbed4eb9d17"
+      }
+    },
+    "tensors": {
+      "bus": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+        "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+      },
+      "zidane": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+        "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+      }
+    }
+  },
+  "head-measure": {
+    "engines": {
+      "control": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/yolo26m-2026-10-15/engines/control.engine",
+        "sha256": "b7cd6ed885683ed7c91a3409b2a1e59e6b99a6aecdeadaad8d133854208d262b"
+      },
+      "defer": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/defer.engine",
+        "sha256": "7bda11b59e142c53ca407cb30676ebd62ae1fcba9ffdc31fce72260f997403ec"
+      },
+      "defer_group": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/defer_group.engine",
+        "sha256": "62330cb6553f5cbddac0288926207345d28c9ad2f24c65e30776b8f780d158e7"
+      },
+      "defer_fold_group": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/defer_fold_group.engine",
+        "sha256": "721ad95e15a26ed4d0d7480a99c02c26f8617f0bfc15b1bb145a6b45c798a01e"
+      }
+    },
+    "plugins": {},
+    "tensors": {
+      "bus": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+        "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+      },
+      "zidane": {
+        "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+        "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+      }
+    }
+  },
+  "measure": {
+    "control": {
+      "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/yolo26m-2026-10-15/engines/control.engine",
+      "sha256": "b7cd6ed885683ed7c91a3409b2a1e59e6b99a6aecdeadaad8d133854208d262b"
+    },
+    "rebuilt": {
+      "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/rebuilt.engine",
+      "sha256": "031b4721c7a9ba0e1a1f8e77a5035f4acbafe9544b283a50a793aaf1483eff6b"
+    },
+    "fused": {
+      "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/fused.engine",
+      "sha256": "3970e2da9e2672eeb6b115910c2c1cf56fb86b4b4bd91cd3d4565a6f0e42a2e9"
+    },
+    "grouped": {
+      "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/yolo26m-2026-10-15/engines/grouped.engine",
+      "sha256": "a3eabc58810b1fd1819d9aa00096b631f8d457d36a3dca56a3e2435fbb2c16d0"
+    },
+    "plugin": {
+      "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/neck-fusion/libresize_concat.so",
+      "sha256": "3d2e8bf60428d0c322e0cd67fd79f082487d10bd386d9966590e6cbed4eb9d17"
+    },
+    "bus": {
+      "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+      "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+    },
+    "zidane": {
+      "path": "/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+      "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+    }
+  }
+}

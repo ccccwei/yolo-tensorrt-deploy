@@ -1,0 +1,317 @@
+{
+  "kernel": 2,
+  "conv": "/model.1/conv/Conv",
+  "tensorrt": "8.6.1",
+  "numpy": "2.2.6",
+  "force_tactic": false,
+  "input_hwc": [
+    320,
+    320,
+    64
+  ],
+  "interleave": true,
+  "expected_tactic": "0x10988d21fd0dee65",
+  "actual_tactic": "0x10988d21fd0dee65",
+  "expected_name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x128x64_stage3_warpsize2x2x1_g1_tensor16x8x16_t1r3s3_linkable",
+  "actual_name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x128x64_stage3_warpsize2x2x1_g1_tensor16x8x16_t1r3s3_linkable",
+  "layers": 1,
+  "tactic_match": true,
+  "seed": 23,
+  "modes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rounding": "away",
+  "bias_rounding": "away",
+  "coefficients_sha256": "2a276d94f966326a126f43b269396695dcdabd55bd75f77b4349ab93f62eab17",
+  "sha256": {
+    "artifacts/yolo26m-roofline/narrow.onnx": "fb80bf54f4fed9e7269dd645b613b96f569c715f879ca91ed948521b2e59d3a0",
+    "artifacts/yolo26m-roofline/selected/combined.layers.json": "dac349dc808c3310053845f48ab1f80d27f3d2b8f060c9e82d13434f10286348",
+    "artifacts/yolo26m-projections/k2/libk2c.so": "79d7c90eb2172648a40773241b6b34a0649f1f869914ea78fda4c5262dc64b3b",
+    "artifacts/yolo26m-sub3/selected/fast.cache": "0fd2a4aac5cb46586ba54ab1f3122133a503de10ef7bee6d4d71dc8a1989b5ba"
+  },
+  "warmup": 40,
+  "iterations": 250,
+  "rounds": 7,
+  "samples": [
+    {
+      "input_sha256": "6767f38aa3f61197378f955fd56a8b66683769c9e362d1dcea009af3e6ff9258",
+      "control_sha256": "87ac4640c736073f3f08d9f67850265caeeb8bd668b6ffb458ac8cee94adbdef",
+      "modes": {
+        "0": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "87ac4640c736073f3f08d9f67850265caeeb8bd668b6ffb458ac8cee94adbdef",
+          "max_abs_finite": 0.0
+        },
+        "1": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "87ac4640c736073f3f08d9f67850265caeeb8bd668b6ffb458ac8cee94adbdef",
+          "max_abs_finite": 0.0
+        },
+        "2": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "87ac4640c736073f3f08d9f67850265caeeb8bd668b6ffb458ac8cee94adbdef",
+          "max_abs_finite": 0.0
+        },
+        "3": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "87ac4640c736073f3f08d9f67850265caeeb8bd668b6ffb458ac8cee94adbdef",
+          "max_abs_finite": 0.0
+        },
+        "4": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "87ac4640c736073f3f08d9f67850265caeeb8bd668b6ffb458ac8cee94adbdef",
+          "max_abs_finite": 0.0
+        },
+        "5": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "87ac4640c736073f3f08d9f67850265caeeb8bd668b6ffb458ac8cee94adbdef",
+          "max_abs_finite": 0.0
+        },
+        "6": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "87ac4640c736073f3f08d9f67850265caeeb8bd668b6ffb458ac8cee94adbdef",
+          "max_abs_finite": 0.0
+        },
+        "7": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "87ac4640c736073f3f08d9f67850265caeeb8bd668b6ffb458ac8cee94adbdef",
+          "max_abs_finite": 0.0
+        },
+        "8": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "87ac4640c736073f3f08d9f67850265caeeb8bd668b6ffb458ac8cee94adbdef",
+          "max_abs_finite": 0.0
+        },
+        "9": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "87ac4640c736073f3f08d9f67850265caeeb8bd668b6ffb458ac8cee94adbdef",
+          "max_abs_finite": 0.0
+        }
+      }
+    },
+    {
+      "input_sha256": "00bc82f8188e38478a7543f692d77e8ce287c0cf619458a87905c71242b059cb",
+      "control_sha256": "e284cecbfc3065923195e90b030fb780b4a3962600c254b667263965210a2b92",
+      "modes": {
+        "0": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "e284cecbfc3065923195e90b030fb780b4a3962600c254b667263965210a2b92",
+          "max_abs_finite": 0.0
+        },
+        "1": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "e284cecbfc3065923195e90b030fb780b4a3962600c254b667263965210a2b92",
+          "max_abs_finite": 0.0
+        },
+        "2": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "e284cecbfc3065923195e90b030fb780b4a3962600c254b667263965210a2b92",
+          "max_abs_finite": 0.0
+        },
+        "3": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "e284cecbfc3065923195e90b030fb780b4a3962600c254b667263965210a2b92",
+          "max_abs_finite": 0.0
+        },
+        "4": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "e284cecbfc3065923195e90b030fb780b4a3962600c254b667263965210a2b92",
+          "max_abs_finite": 0.0
+        },
+        "5": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "e284cecbfc3065923195e90b030fb780b4a3962600c254b667263965210a2b92",
+          "max_abs_finite": 0.0
+        },
+        "6": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "e284cecbfc3065923195e90b030fb780b4a3962600c254b667263965210a2b92",
+          "max_abs_finite": 0.0
+        },
+        "7": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "e284cecbfc3065923195e90b030fb780b4a3962600c254b667263965210a2b92",
+          "max_abs_finite": 0.0
+        },
+        "8": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "e284cecbfc3065923195e90b030fb780b4a3962600c254b667263965210a2b92",
+          "max_abs_finite": 0.0
+        },
+        "9": {
+          "values": 3276800,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "e284cecbfc3065923195e90b030fb780b4a3962600c254b667263965210a2b92",
+          "max_abs_finite": 0.0
+        }
+      }
+    }
+  ],
+  "round_mean_us": [
+    {
+      "trt": 140.61158752441406,
+      "0": 117.24390411376953,
+      "1": 124.69414520263672,
+      "2": 167.28831481933594,
+      "3": 133.3633270263672,
+      "4": 121.0613784790039,
+      "5": 118.86886596679688,
+      "6": 119.64364624023438,
+      "7": 114.77811431884766,
+      "8": 210.51365661621094,
+      "9": 200.0828094482422
+    },
+    {
+      "0": 111.32096099853516,
+      "1": 122.37644958496094,
+      "2": 166.795654296875,
+      "3": 129.70803833007812,
+      "4": 118.92339324951172,
+      "5": 118.5696029663086,
+      "6": 120.04045104980469,
+      "7": 114.93440246582031,
+      "8": 209.21817016601562,
+      "9": 198.29965209960938,
+      "trt": 129.4213104248047
+    },
+    {
+      "1": 115.80966186523438,
+      "2": 166.51405334472656,
+      "3": 128.77658081054688,
+      "4": 118.32780456542969,
+      "5": 117.55110168457031,
+      "6": 119.12448120117188,
+      "7": 114.18828582763672,
+      "8": 211.0049285888672,
+      "9": 198.3443145751953,
+      "trt": 129.5959014892578,
+      "0": 111.94931030273438
+    },
+    {
+      "2": 166.63845825195312,
+      "3": 128.9336395263672,
+      "4": 118.2999038696289,
+      "5": 117.52742767333984,
+      "6": 119.23865509033203,
+      "7": 114.34803009033203,
+      "8": 209.75039672851562,
+      "9": 198.21388244628906,
+      "trt": 129.13868713378906,
+      "0": 112.09523010253906,
+      "1": 121.7786865234375
+    },
+    {
+      "3": 129.40953063964844,
+      "4": 118.115966796875,
+      "5": 117.98860931396484,
+      "6": 119.55391693115234,
+      "7": 114.13094329833984,
+      "8": 209.3492431640625,
+      "9": 198.0702667236328,
+      "trt": 129.33529663085938,
+      "0": 111.37843322753906,
+      "1": 121.15455627441406,
+      "2": 166.5788116455078
+    },
+    {
+      "4": 116.85478210449219,
+      "5": 117.05510711669922,
+      "6": 119.44230651855469,
+      "7": 114.36851501464844,
+      "8": 209.0188751220703,
+      "9": 198.23309326171875,
+      "trt": 129.077880859375,
+      "0": 111.52588653564453,
+      "1": 122.62553405761719,
+      "2": 166.53517150878906,
+      "3": 128.82662963867188
+    },
+    {
+      "5": 118.28428649902344,
+      "6": 119.81619262695312,
+      "7": 114.65433502197266,
+      "8": 209.57183837890625,
+      "9": 198.2423095703125,
+      "trt": 129.52435302734375,
+      "0": 111.56224060058594,
+      "1": 122.10176086425781,
+      "2": 166.5707550048828,
+      "3": 128.60211181640625,
+      "4": 118.54643249511719
+    }
+  ],
+  "median_us": {
+    "trt": 129.4213104248047,
+    "0": 111.56224060058594,
+    "1": 122.10176086425781,
+    "2": 166.5788116455078,
+    "3": 128.9336395263672,
+    "4": 118.32780456542969,
+    "5": 117.98860931396484,
+    "6": 119.55391693115234,
+    "7": 114.36851501464844,
+    "8": 209.57183837890625,
+    "9": 198.2423095703125
+  },
+  "bit_exact": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true
+  },
+  "passed": true
+}

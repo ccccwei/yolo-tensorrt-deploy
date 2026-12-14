@@ -1,0 +1,221 @@
+{
+  "tensorrt": "8.6.1",
+  "numpy": "2.2.6",
+  "samples": 4,
+  "seed": 23,
+  "distribution": "standard normal cast to FP16, reset RNG per layer and engine",
+  "sha256": {
+    "artifacts/yolo26m-projections/ptail.onnx": "d1916cb2bd63ad3caab0c9ffcc7816ddb88dca73514340a5011de1308482d487",
+    "artifacts/yolo26m-projections/engines/ptail.layers.json": "03d6d3a099346cf7c58623c659df79fe25a8839b6da579303e879cbacec91cb7",
+    "artifacts/yolo26m-projections/engines/ptail.cache": "ad65a2cce3249227dcde2901fccbcdd128f16ee7a315f02bb38d465bf71fae37",
+    "artifacts/yolo26m-fusion/soft.onnx": "decf9b0ca152d6b534cde87e440c894ddea6c98ef725d05263ba889583d27138",
+    "artifacts/yolo26m-fusion/libtuned.so": "ce9d6f774ae6066432180d92139936ddea39bf691e4326c437d5f3559166d575"
+  },
+  "layers": [
+    {
+      "values": 1638400,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "5ce51998a9f1769bbf219d5c47f1028229f7d081e7046c198d0b1bc89834ee2d",
+      "candidate_sha256": "5ce51998a9f1769bbf219d5c47f1028229f7d081e7046c198d0b1bc89834ee2d",
+      "kernel": 15,
+      "conv": "/model.4/m.0/m/m.0/cv1/conv/Conv",
+      "inputs": [
+        "/model.4/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.4/m.0/m/m.0/cv1/act/Mul_output_0",
+      "expected_tactic": "0xcd1874fa76e36ecf",
+      "actual_tactic": "0xcd1874fa76e36ecf",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 1638400,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "1d0562d71b8dcaa086700bc2a2c5af6a1aa0085f2ca5e1891a35b245f39a8325",
+      "candidate_sha256": "1d0562d71b8dcaa086700bc2a2c5af6a1aa0085f2ca5e1891a35b245f39a8325",
+      "kernel": 16,
+      "conv": "/model.4/m.0/m/m.0/cv2/conv/Conv",
+      "inputs": [
+        "/model.4/m.0/m/m.0/cv1/act/Mul_output_0",
+        "/model.4/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.4/m.0/m/m.0/Add_output_0",
+      "expected_tactic": "0xd1aaad17ca35fbaa",
+      "actual_tactic": "0xd1aaad17ca35fbaa",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 1638400,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "07c918cd84dd83544cd8755b93302005688c54ea530158f00b0821d671cc4f7c",
+      "candidate_sha256": "07c918cd84dd83544cd8755b93302005688c54ea530158f00b0821d671cc4f7c",
+      "kernel": 17,
+      "conv": "/model.4/m.0/m/m.1/cv1/conv/Conv",
+      "inputs": [
+        "/model.4/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.4/m.0/m/m.1/cv1/act/Mul_output_0",
+      "expected_tactic": "0xcd1874fa76e36ecf",
+      "actual_tactic": "0xcd1874fa76e36ecf",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 1638400,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "f083b2c66586f901f5a84ebc1eec4ac81defad7d02c4e258f189553f44c354e6",
+      "candidate_sha256": "f083b2c66586f901f5a84ebc1eec4ac81defad7d02c4e258f189553f44c354e6",
+      "kernel": 18,
+      "conv": "/model.4/m.0/m/m.1/cv2/conv/Conv",
+      "inputs": [
+        "/model.4/m.0/m/m.1/cv1/act/Mul_output_0",
+        "/model.4/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.4/m.0/m/m.1/Add_output_0",
+      "expected_tactic": "0xd1aaad17ca35fbaa",
+      "actual_tactic": "0xd1aaad17ca35fbaa",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 1638400,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "7bb6af33597aba8bbb7801893525f6def5d285a1d0a7ec98ebe03ff6504ee562",
+      "candidate_sha256": "7bb6af33597aba8bbb7801893525f6def5d285a1d0a7ec98ebe03ff6504ee562",
+      "kernel": 83,
+      "conv": "/model.16/m.0/m/m.0/cv1/conv/Conv",
+      "inputs": [
+        "/model.16/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.16/m.0/m/m.0/cv1/act/Mul_output_0",
+      "expected_tactic": "0xcd1874fa76e36ecf",
+      "actual_tactic": "0xcd1874fa76e36ecf",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 1638400,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "1e920f00cdd99ae27f98e5a24f2a8a6f00695fd336b5855c8bc6cfb322302584",
+      "candidate_sha256": "1e920f00cdd99ae27f98e5a24f2a8a6f00695fd336b5855c8bc6cfb322302584",
+      "kernel": 84,
+      "conv": "/model.16/m.0/m/m.0/cv2/conv/Conv",
+      "inputs": [
+        "/model.16/m.0/m/m.0/cv1/act/Mul_output_0",
+        "/model.16/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.16/m.0/m/m.0/Add_output_0",
+      "expected_tactic": "0xd1aaad17ca35fbaa",
+      "actual_tactic": "0xd1aaad17ca35fbaa",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 1638400,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "a4cb3370e5ffd8b0f058de31792132ca9b7f80092dc75b8ae13bb10cbd427e51",
+      "candidate_sha256": "a4cb3370e5ffd8b0f058de31792132ca9b7f80092dc75b8ae13bb10cbd427e51",
+      "kernel": 85,
+      "conv": "/model.16/m.0/m/m.1/cv1/conv/Conv",
+      "inputs": [
+        "/model.16/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.16/m.0/m/m.1/cv1/act/Mul_output_0",
+      "expected_tactic": "0xcd1874fa76e36ecf",
+      "actual_tactic": "0xcd1874fa76e36ecf",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 1638400,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "4ac8aa2be1eaebd84f067d6ff797a91713918ad4e19811cf3a6a0a301446d7b3",
+      "candidate_sha256": "4ac8aa2be1eaebd84f067d6ff797a91713918ad4e19811cf3a6a0a301446d7b3",
+      "kernel": 86,
+      "conv": "/model.16/m.0/m/m.1/cv2/conv/Conv",
+      "inputs": [
+        "/model.16/m.0/m/m.1/cv1/act/Mul_output_0",
+        "/model.16/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.16/m.0/m/m.1/Add_output_0",
+      "expected_tactic": "0xd1aaad17ca35fbaa",
+      "actual_tactic": "0xd1aaad17ca35fbaa",
+      "tactic_match": true,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

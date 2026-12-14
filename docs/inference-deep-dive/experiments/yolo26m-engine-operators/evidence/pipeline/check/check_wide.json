@@ -1,0 +1,323 @@
+{
+  "tensorrt": "8.6.1",
+  "numpy": "2.2.6",
+  "samples": 4,
+  "seed": 23,
+  "distribution": "standard normal cast to FP16, reset RNG per layer and engine",
+  "sha256": {
+    "artifacts/yolo26m-fusion/selected/optimized.onnx": "decf9b0ca152d6b534cde87e440c894ddea6c98ef725d05263ba889583d27138",
+    "artifacts/yolo26m-fusion/selected/optimized.layers.json": "14902238e3e3b88b5c3eab41f4ca46c438c7e312f23d855a2705a4b18f071de6",
+    "artifacts/yolo26m-fusion/selected/optimized.cache": "74d382da776509eaf036ca3caf1ffafb0ebd5eaaa4e3eb1530fa9133b7e43049",
+    "artifacts/yolo26m-pipeline/final.onnx": "fa6034a7bb806db551fe83fc41e02e05c64b5ae4efcba2d9b7e6ccdb86bcf23f",
+    "artifacts/yolo26m-pipeline/pipeline.so": "b4929eeaaefa91b915d3c30079658b175fa14771d5a1959a2f4b99d9d3f1c5ce"
+  },
+  "layers": [
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "7a7e88869e877c1a5e4a3c09f69494917186eecfac571bcf7cfe927a6053a797",
+      "candidate_sha256": "7a7e88869e877c1a5e4a3c09f69494917186eecfac571bcf7cfe927a6053a797",
+      "kernel": 22,
+      "conv": "/model.6/m.0/m/m.0/cv1/conv/Conv",
+      "inputs": [
+        "/model.6/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.6/m.0/m/m.0/cv1/act/Mul_output_0",
+      "expected_tactic": "0x4db79797bad0af06",
+      "actual_tactic": "0x4db79797bad0af06",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "93d4fd03c54e5732304dd259bb620911c504ba77a769d67db8628d1ece6269c6",
+      "candidate_sha256": "93d4fd03c54e5732304dd259bb620911c504ba77a769d67db8628d1ece6269c6",
+      "kernel": 23,
+      "conv": "/model.6/m.0/m/m.0/cv2/conv/Conv",
+      "inputs": [
+        "/model.6/m.0/m/m.0/cv1/act/Mul_output_0",
+        "/model.6/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.6/m.0/m/m.0/Add_output_0",
+      "expected_tactic": "0xdb0b80f591d1bb6d",
+      "actual_tactic": "0xdb0b80f591d1bb6d",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "e02c89cdc173c03af86f2d6c97acb2e09ee696ece5a1b58d5228ee081ade3d32",
+      "candidate_sha256": "e02c89cdc173c03af86f2d6c97acb2e09ee696ece5a1b58d5228ee081ade3d32",
+      "kernel": 24,
+      "conv": "/model.6/m.0/m/m.1/cv1/conv/Conv",
+      "inputs": [
+        "/model.6/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.6/m.0/m/m.1/cv1/act/Mul_output_0",
+      "expected_tactic": "0x4db79797bad0af06",
+      "actual_tactic": "0x4db79797bad0af06",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "990914c08a2dc403ad235251a12d1bba5609e74c656fd5662944513149f17c13",
+      "candidate_sha256": "990914c08a2dc403ad235251a12d1bba5609e74c656fd5662944513149f17c13",
+      "kernel": 25,
+      "conv": "/model.6/m.0/m/m.1/cv2/conv/Conv",
+      "inputs": [
+        "/model.6/m.0/m/m.1/cv1/act/Mul_output_0",
+        "/model.6/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.6/m.0/m/m.1/Add_output_0",
+      "expected_tactic": "0xdb0b80f591d1bb6d",
+      "actual_tactic": "0xdb0b80f591d1bb6d",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "313cfda99191445edaf99c41c6420775221d29e0dd1e30e4c725338fe31136b5",
+      "candidate_sha256": "313cfda99191445edaf99c41c6420775221d29e0dd1e30e4c725338fe31136b5",
+      "kernel": 63,
+      "conv": "/model.13/m.0/m/m.0/cv1/conv/Conv",
+      "inputs": [
+        "/model.13/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.13/m.0/m/m.0/cv1/act/Mul_output_0",
+      "expected_tactic": "0x4db79797bad0af06",
+      "actual_tactic": "0x4db79797bad0af06",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "b63fc8792e9d46a0a2d5d8b0f1bc8736212acd0c2ed14241765155d0d5efba47",
+      "candidate_sha256": "b63fc8792e9d46a0a2d5d8b0f1bc8736212acd0c2ed14241765155d0d5efba47",
+      "kernel": 64,
+      "conv": "/model.13/m.0/m/m.0/cv2/conv/Conv",
+      "inputs": [
+        "/model.13/m.0/m/m.0/cv1/act/Mul_output_0",
+        "/model.13/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.13/m.0/m/m.0/Add_output_0",
+      "expected_tactic": "0xdb0b80f591d1bb6d",
+      "actual_tactic": "0xdb0b80f591d1bb6d",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "da243e037b4afb249188ab0d96f452f8a7749aa447c168398637ccdcbf61bd4a",
+      "candidate_sha256": "da243e037b4afb249188ab0d96f452f8a7749aa447c168398637ccdcbf61bd4a",
+      "kernel": 65,
+      "conv": "/model.13/m.0/m/m.1/cv1/conv/Conv",
+      "inputs": [
+        "/model.13/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.13/m.0/m/m.1/cv1/act/Mul_output_0",
+      "expected_tactic": "0x4db79797bad0af06",
+      "actual_tactic": "0x4db79797bad0af06",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "9e8e6e4819b1befc7e8ac7d75d02b790266d5308402a3ae11a56d907e2999035",
+      "candidate_sha256": "9e8e6e4819b1befc7e8ac7d75d02b790266d5308402a3ae11a56d907e2999035",
+      "kernel": 66,
+      "conv": "/model.13/m.0/m/m.1/cv2/conv/Conv",
+      "inputs": [
+        "/model.13/m.0/m/m.1/cv1/act/Mul_output_0",
+        "/model.13/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.13/m.0/m/m.1/Add_output_0",
+      "expected_tactic": "0xdb0b80f591d1bb6d",
+      "actual_tactic": "0xdb0b80f591d1bb6d",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "383b7743e4630a164687463fca40e6295ccb9c0777024f35a096c467d6718f93",
+      "candidate_sha256": "383b7743e4630a164687463fca40e6295ccb9c0777024f35a096c467d6718f93",
+      "kernel": 80,
+      "conv": "/model.19/m.0/m/m.0/cv1/conv/Conv",
+      "inputs": [
+        "/model.19/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.19/m.0/m/m.0/cv1/act/Mul_output_0",
+      "expected_tactic": "0x4db79797bad0af06",
+      "actual_tactic": "0x4db79797bad0af06",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "3f095c60d3b8241d573671ae62fff0e5919efa7292f07c2bc24ec42555dfd703",
+      "candidate_sha256": "3f095c60d3b8241d573671ae62fff0e5919efa7292f07c2bc24ec42555dfd703",
+      "kernel": 81,
+      "conv": "/model.19/m.0/m/m.0/cv2/conv/Conv",
+      "inputs": [
+        "/model.19/m.0/m/m.0/cv1/act/Mul_output_0",
+        "/model.19/m.0/cv1/act/Mul_output_0"
+      ],
+      "output": "/model.19/m.0/m/m.0/Add_output_0",
+      "expected_tactic": "0xdb0b80f591d1bb6d",
+      "actual_tactic": "0xdb0b80f591d1bb6d",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "4c1b23ce4351eb2d983b8174c27ded8521546b674f57d291049745492c7556ac",
+      "candidate_sha256": "4c1b23ce4351eb2d983b8174c27ded8521546b674f57d291049745492c7556ac",
+      "kernel": 82,
+      "conv": "/model.19/m.0/m/m.1/cv1/conv/Conv",
+      "inputs": [
+        "/model.19/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.19/m.0/m/m.1/cv1/act/Mul_output_0",
+      "expected_tactic": "0x4db79797bad0af06",
+      "actual_tactic": "0x4db79797bad0af06",
+      "tactic_match": true,
+      "passed": true
+    },
+    {
+      "values": 819200,
+      "bitwise_mismatched_values": 0,
+      "mismatches_per_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonfinite_pairs": 0,
+      "max_abs_finite": 0.0,
+      "mean_abs_finite": 0.0,
+      "control_sha256": "3f364eeb66e5d3ba049278d4e5560b504d53aa9b781eeca94280b4cd6c09f383",
+      "candidate_sha256": "3f364eeb66e5d3ba049278d4e5560b504d53aa9b781eeca94280b4cd6c09f383",
+      "kernel": 83,
+      "conv": "/model.19/m.0/m/m.1/cv2/conv/Conv",
+      "inputs": [
+        "/model.19/m.0/m/m.1/cv1/act/Mul_output_0",
+        "/model.19/m.0/m/m.0/Add_output_0"
+      ],
+      "output": "/model.19/m.0/m/m.1/Add_output_0",
+      "expected_tactic": "0xdb0b80f591d1bb6d",
+      "actual_tactic": "0xdb0b80f591d1bb6d",
+      "tactic_match": true,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

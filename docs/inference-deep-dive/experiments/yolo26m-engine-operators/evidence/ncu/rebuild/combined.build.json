@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/usr/local/TensorRT/bin/trtexec",
+    "--onnx=artifacts/yolo26m-roofline/rebuild/narrow.onnx",
+    "--saveEngine=artifacts/yolo26m-roofline/rebuild/combined.engine",
+    "--fp16",
+    "--memPoolSize=workspace:1024",
+    "--skipInference",
+    "--profilingVerbosity=detailed",
+    "--builderOptimizationLevel=3",
+    "--timingCacheFile=artifacts/yolo26m-roofline/rebuild/combined.cache",
+    "--exportLayerInfo=artifacts/yolo26m-roofline/rebuild/combined.layers.json",
+    "--staticPlugins=artifacts/yolo26m-roofline/rebuild/libcombined.so"
+  ],
+  "onnx_sha256": "fb80bf54f4fed9e7269dd645b613b96f569c715f879ca91ed948521b2e59d3a0",
+  "seed_sha256": "0fd2a4aac5cb46586ba54ab1f3122133a503de10ef7bee6d4d71dc8a1989b5ba",
+  "plugin_sha256": "3df165f4c011cea379517d7bbb4f25ba6083fabc2d71a43d4344ca5173992da5",
+  "wall_s": 20.496114137000404,
+  "returncode": 0,
+  "engine_sha256": "9a5b0ebcda20f01666562e91eb2f966de625274e6fc859214dcd2351d27a56ba"
+}

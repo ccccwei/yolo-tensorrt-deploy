@@ -1,0 +1,295 @@
+{
+  "kernel": 16,
+  "actual": "0xd1aaad17ca35fbaa",
+  "expected": "0xd1aaad17ca35fbaa",
+  "samples": [
+    {
+      "input_sha256": "1ad118ac19ad0d25b7cafb28f8af0ec4b1f2e50b8b3eda03e03861983c28dc6b",
+      "control_sha256": "d5525ad0ff1dd9dd6485622db5d386b7a7e2b0bd74f0ccad1911656886ff3416",
+      "modes": {
+        "0": {
+          "values": 409600,
+          "bitwise_mismatched_values": 216371,
+          "nonfinite_pairs": 0,
+          "sha256": "1fed4dcd52b8b19d0e21828fe06045d3ead8f81e565fb376904681ec0838c8f7",
+          "max_abs_finite": 0.02734375,
+          "first_difference": {
+            "hwc": [
+              0,
+              0,
+              5
+            ],
+            "reference_bits": 47936,
+            "candidate_bits": 47935
+          }
+        },
+        "1": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "d5525ad0ff1dd9dd6485622db5d386b7a7e2b0bd74f0ccad1911656886ff3416",
+          "max_abs_finite": 0.0
+        },
+        "2": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "d5525ad0ff1dd9dd6485622db5d386b7a7e2b0bd74f0ccad1911656886ff3416",
+          "max_abs_finite": 0.0
+        },
+        "3": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "d5525ad0ff1dd9dd6485622db5d386b7a7e2b0bd74f0ccad1911656886ff3416",
+          "max_abs_finite": 0.0
+        },
+        "4": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "d5525ad0ff1dd9dd6485622db5d386b7a7e2b0bd74f0ccad1911656886ff3416",
+          "max_abs_finite": 0.0
+        },
+        "5": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "d5525ad0ff1dd9dd6485622db5d386b7a7e2b0bd74f0ccad1911656886ff3416",
+          "max_abs_finite": 0.0
+        },
+        "6": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "d5525ad0ff1dd9dd6485622db5d386b7a7e2b0bd74f0ccad1911656886ff3416",
+          "max_abs_finite": 0.0
+        },
+        "7": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "d5525ad0ff1dd9dd6485622db5d386b7a7e2b0bd74f0ccad1911656886ff3416",
+          "max_abs_finite": 0.0
+        },
+        "8": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "d5525ad0ff1dd9dd6485622db5d386b7a7e2b0bd74f0ccad1911656886ff3416",
+          "max_abs_finite": 0.0
+        },
+        "9": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "d5525ad0ff1dd9dd6485622db5d386b7a7e2b0bd74f0ccad1911656886ff3416",
+          "max_abs_finite": 0.0
+        }
+      }
+    },
+    {
+      "input_sha256": "db7f5a6030aa0eeb07d070bd65828750401c1343e41a878652f611c3f86476a5",
+      "control_sha256": "77cef6d440b985336b01a1bd8623162f1af473ce75785b85db15a128badeabbc",
+      "modes": {
+        "0": {
+          "values": 409600,
+          "bitwise_mismatched_values": 216275,
+          "nonfinite_pairs": 0,
+          "sha256": "6e1bb60df5c55555f874b9f4468fb408eb300d5bf411c7b9228490afa0b59b37",
+          "max_abs_finite": 0.025390625,
+          "first_difference": {
+            "hwc": [
+              0,
+              0,
+              0
+            ],
+            "reference_bits": 45760,
+            "candidate_bits": 45764
+          }
+        },
+        "1": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "77cef6d440b985336b01a1bd8623162f1af473ce75785b85db15a128badeabbc",
+          "max_abs_finite": 0.0
+        },
+        "2": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "77cef6d440b985336b01a1bd8623162f1af473ce75785b85db15a128badeabbc",
+          "max_abs_finite": 0.0
+        },
+        "3": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "77cef6d440b985336b01a1bd8623162f1af473ce75785b85db15a128badeabbc",
+          "max_abs_finite": 0.0
+        },
+        "4": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "77cef6d440b985336b01a1bd8623162f1af473ce75785b85db15a128badeabbc",
+          "max_abs_finite": 0.0
+        },
+        "5": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "77cef6d440b985336b01a1bd8623162f1af473ce75785b85db15a128badeabbc",
+          "max_abs_finite": 0.0
+        },
+        "6": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "77cef6d440b985336b01a1bd8623162f1af473ce75785b85db15a128badeabbc",
+          "max_abs_finite": 0.0
+        },
+        "7": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "77cef6d440b985336b01a1bd8623162f1af473ce75785b85db15a128badeabbc",
+          "max_abs_finite": 0.0
+        },
+        "8": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "77cef6d440b985336b01a1bd8623162f1af473ce75785b85db15a128badeabbc",
+          "max_abs_finite": 0.0
+        },
+        "9": {
+          "values": 409600,
+          "bitwise_mismatched_values": 0,
+          "nonfinite_pairs": 0,
+          "sha256": "77cef6d440b985336b01a1bd8623162f1af473ce75785b85db15a128badeabbc",
+          "max_abs_finite": 0.0
+        }
+      }
+    }
+  ],
+  "round_mean_us": [
+    {
+      "trt": 20.500480106898717,
+      "0": 19.066239765712194,
+      "1": 24.94089126586914,
+      "2": 16.744136810302734,
+      "3": 19.07264028276716,
+      "4": 20.851016725812638,
+      "5": 26.515748160226003,
+      "6": 22.76498249598912,
+      "7": 25.88672092982701,
+      "8": 17.516251972743444,
+      "9": 17.372891562325613
+    },
+    {
+      "0": 19.053257533482142,
+      "1": 24.952501569475448,
+      "2": 15.842742919921875,
+      "3": 18.039954049246653,
+      "4": 19.785600389753068,
+      "5": 25.166081019810267,
+      "6": 21.69417108808245,
+      "7": 24.642835344587052,
+      "8": 16.48932593209403,
+      "9": 16.231862476893834,
+      "trt": 19.33312007359096
+    },
+    {
+      "1": 23.870904105050222,
+      "2": 15.669028418404716,
+      "3": 18.020206178937638,
+      "4": 19.789530890328543,
+      "5": 25.245988028390066,
+      "6": 21.719771793910436,
+      "7": 24.666971479143417,
+      "8": 16.532479694911412,
+      "9": 16.31012507847377,
+      "trt": 19.470629010881698,
+      "0": 18.194834845406668
+    },
+    {
+      "2": 15.661348615373884,
+      "3": 18.013623101370676,
+      "4": 19.77490288870675,
+      "5": 25.1962525503976,
+      "6": 21.75844601222447,
+      "7": 24.672549111502512,
+      "8": 16.53787476675851,
+      "9": 16.26523426600865,
+      "trt": 19.47099413190569,
+      "0": 18.084754943847656,
+      "1": 23.744640350341797
+    },
+    {
+      "3": 17.891199929373606,
+      "4": 19.719314575195312,
+      "5": 24.979749407087052,
+      "6": 21.565440041678293,
+      "7": 24.581851959228516,
+      "8": 16.407405308314733,
+      "9": 16.091245923723495,
+      "trt": 19.139291218348912,
+      "0": 17.999907902308873,
+      "1": 23.709989275251115,
+      "2": 15.537646157400948
+    },
+    {
+      "4": 19.71337182181222,
+      "5": 24.976822989327566,
+      "6": 21.5595885685512,
+      "7": 24.59903989519392,
+      "8": 16.421759469168528,
+      "9": 16.116845267159597,
+      "trt": 19.1194520677839,
+      "0": 18.006674902779714,
+      "1": 23.755795615059988,
+      "2": 15.566810880388532,
+      "3": 17.91707447596959
+    },
+    {
+      "5": 24.979749407087052,
+      "6": 21.573851449148997,
+      "7": 24.596481323242188,
+      "8": 16.41033172607422,
+      "9": 16.070949009486608,
+      "trt": 19.137097767421178,
+      "0": 18.004845210484095,
+      "1": 23.712912968226842,
+      "2": 15.544320515223912,
+      "3": 17.884892054966517,
+      "4": 19.73604610988072
+    }
+  ],
+  "median_us": {
+    "trt": 19.33312007359096,
+    "0": 18.084754943847656,
+    "1": 23.755795615059988,
+    "2": 15.661348615373884,
+    "3": 18.013623101370676,
+    "4": 19.77490288870675,
+    "5": 25.166081019810267,
+    "6": 21.69417108808245,
+    "7": 24.642835344587052,
+    "8": 16.48932593209403,
+    "9": 16.231862476893834
+  },
+  "bit_exact": {
+    "0": false,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true
+  }
+}

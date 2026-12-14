@@ -1,0 +1,56 @@
+--- a/sppf.cu
++++ b/sppf.cu
+@@ -27,9 +27,22 @@
+     return maximum(maximum(left, right), *p);
+ }
+ 
++// Experimental variant: change only the global load/store vector width.
++__device__ __forceinline__ Four unpack(uint2 v) {
++    Four f;
++    memcpy(&f, &v, sizeof(f));
++    return f;
++}
++
++__device__ __forceinline__ uint2 pack(Four f) {
++    uint2 v;
++    memcpy(&v, &f, sizeof(v));
++    return v;
++}
++
+ // Four channels per block. Each thread holds one of the 400 spatial positions.
+ // The 2-pixel halo on each side stays at -inf for all three iterations.
+-__global__ void sppf(const Four* __restrict__ input, Four* __restrict__ output) {
++__global__ void sppf(const uint2* __restrict__ input, uint2* __restrict__ output) {
+     __shared__ Four vertical[24 * 24];
+     __shared__ Four horizontal[24 * 24];
+     const int pixel = threadIdx.x;
+@@ -44,9 +57,9 @@
+         vertical[(row + 2) * 24 + edge + (edge >= 2 ? 20 : 0)] = {low, low};
+         horizontal[(edge + (edge >= 2 ? 20 : 0)) * 24 + row + 2] = {low, low};
+     }
+-    Four v = input[pixel * 64 + group];
++    Four v = unpack(input[pixel * 64 + group]);
+     vertical[cell] = v;
+-    output[pixel * 256 + group] = v;
++    output[pixel * 256 + group] = pack(v);
+     #pragma unroll
+     for (int stage = 1; stage <= 3; ++stage) {
+         __syncthreads();
+@@ -54,7 +67,7 @@
+         __syncthreads();
+         v = max5<24>(&horizontal[cell]);
+         vertical[cell] = v;
+-        output[pixel * 256 + stage * 64 + group] = v;
++        output[pixel * 256 + stage * 64 + group] = pack(v);
+     }
+ }
+ 
+@@ -91,7 +104,7 @@
+     int32_t enqueue(const PluginTensorDesc* in, const PluginTensorDesc* out, const void* const* input,
+                     void* const* output, void*, cudaStream_t stream) noexcept override {
+         if (!validTensor(0, in[0]) || !validTensor(1, out[0])) return 1;
+-        sppf<<<64, 400, 0, stream>>>(static_cast<const Four*>(input[0]), static_cast<Four*>(output[0]));
++        sppf<<<64, 400, 0, stream>>>(static_cast<const uint2*>(input[0]), static_cast<uint2*>(output[0]));
+         return cudaPeekAtLastError() == cudaSuccess ? 0 : 1;
+     }
+ 

@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/usr/local/TensorRT/bin/trtexec",
+    "--onnx=artifacts/yolo26m-fusion/rebuild/multiscale.onnx",
+    "--saveEngine=artifacts/yolo26m-fusion/rebuild/optimized.engine",
+    "--fp16",
+    "--memPoolSize=workspace:1024",
+    "--skipInference",
+    "--profilingVerbosity=detailed",
+    "--builderOptimizationLevel=3",
+    "--timingCacheFile=artifacts/yolo26m-fusion/rebuild/optimized.cache",
+    "--exportLayerInfo=artifacts/yolo26m-fusion/rebuild/optimized.layers.json",
+    "--staticPlugins=artifacts/yolo26m-fusion/rebuild/libmultiscale.so"
+  ],
+  "onnx_sha256": "decf9b0ca152d6b534cde87e440c894ddea6c98ef725d05263ba889583d27138",
+  "seed_sha256": "ad65a2cce3249227dcde2901fccbcdd128f16ee7a315f02bb38d465bf71fae37",
+  "plugin_sha256": "5463bce74b358d22b8dfd2be994d4f41e3abb1b901f2fd1ce11ce0526ded9af0",
+  "wall_s": 14.173026097996626,
+  "returncode": 0,
+  "engine_sha256": "a7137f71146477465d08d73a8b905134cfcfe0913304417724fb0c3e044bc8c8"
+}

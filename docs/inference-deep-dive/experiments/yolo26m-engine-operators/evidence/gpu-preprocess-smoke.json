@@ -1,0 +1,16 @@
+{
+  "reference": {
+    "registered_cli_boxes_sha256": "391ec12b493b9db1d82eb8856cd5916fed2df2db787c7190b19994e5ea3cb9c4",
+    "gpu_preprocess_raw_sha256": {
+      "bus.jpg.bin": "1a6ce0ede6a791c5863c9c373dcd6bbebf0d7ae607a5bad1c6bc8d6ea2e82cb4",
+      "zidane.jpg.bin": "d96520d49385f3ac7797daa08fa46e01d54684b4212bb061e298369c8784494a"
+    }
+  },
+  "selected": {
+    "registered_cli_boxes_sha256": "391ec12b493b9db1d82eb8856cd5916fed2df2db787c7190b19994e5ea3cb9c4",
+    "gpu_preprocess_raw_sha256": {
+      "bus.jpg.bin": "1a6ce0ede6a791c5863c9c373dcd6bbebf0d7ae607a5bad1c6bc8d6ea2e82cb4",
+      "zidane.jpg.bin": "d96520d49385f3ac7797daa08fa46e01d54684b4212bb061e298369c8784494a"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "engines": {
+    "previous": {
+      "path": "artifacts/yolo26m-fusion/selected/optimized.engine",
+      "sha256": "8ea7adea4aa3607023ebf14a207048916482f98b83e380f839576ba3734b6fb5"
+    },
+    "tiles": {
+      "path": "artifacts/yolo26m-fusion/selected/optimized.engine",
+      "sha256": "8ea7adea4aa3607023ebf14a207048916482f98b83e380f839576ba3734b6fb5"
+    },
+    "exits": {
+      "path": "artifacts/yolo26m-pipeline/variants/exits.engine",
+      "sha256": "ad65fa77f2044f364f6f5ffbe0a0efb9c26c952897401ee1de2cdd058036227c"
+    },
+    "final": {
+      "path": "artifacts/yolo26m-pipeline/variants/final.engine",
+      "sha256": "a5b49fb6a5def651a16db21a8e04d851b76f913b1aa1187c84a53ee30fc5a747"
+    }
+  },
+  "plugins": {
+    "previous": {
+      "path": "artifacts/yolo26m-fusion/selected/libmultiscale.so",
+      "sha256": "ce9d6f774ae6066432180d92139936ddea39bf691e4326c437d5f3559166d575"
+    },
+    "tiles": {
+      "path": "artifacts/yolo26m-pipeline/tiles.so",
+      "sha256": "0bd8ffb3397d71c04880e9302c77e41193aa59e7b90fdd973ef4b559e6365d9b"
+    },
+    "exits": {
+      "path": "artifacts/yolo26m-pipeline/exit.so",
+      "sha256": "88a7abb7e757c1c70a862a31dbd8741a7b5da4563f22490463338fbe75f6849e"
+    },
+    "final": {
+      "path": "artifacts/yolo26m-pipeline/pipeline.so",
+      "sha256": "b4929eeaaefa91b915d3c30079658b175fa14771d5a1959a2f4b99d9d3f1c5ce"
+    }
+  },
+  "tensors": {
+    "bus": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+      "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+    },
+    "zidane": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+      "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+    }
+  }
+}

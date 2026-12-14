@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/usr/local/TensorRT/bin/trtexec",
+    "--onnx=/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/neck-fusion/defer-fold-grouped.onnx",
+    "--saveEngine=/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/defer_fold_group.engine",
+    "--fp16",
+    "--memPoolSize=workspace:1024",
+    "--skipInference",
+    "--profilingVerbosity=detailed",
+    "--builderOptimizationLevel=3",
+    "--timingCacheFile=/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/defer_fold_group.cache",
+    "--exportLayerInfo=/home/aoi/ais/code/ccw/compete/yolo_deploy/artifacts/inference-deep-dive/yolo26m-engine-operators/defer_fold_group.layers.json"
+  ],
+  "onnx_sha256": "553dea88d1d84fac328b7adec3e74ad80244af84b1b0fe5a297101ea8d1949c8",
+  "seed_sha256": "9f058957143bf5f881261dd956aa677797d2daae34fe73972bef22d83f71a6c2",
+  "plugin_sha256": null,
+  "wall_s": 20.886265920009464,
+  "returncode": 0,
+  "engine_sha256": "721ad95e15a26ed4d0d7480a99c02c26f8617f0bfc15b1bb145a6b45c798a01e"
+}

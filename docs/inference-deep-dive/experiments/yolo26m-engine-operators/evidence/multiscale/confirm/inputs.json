@@ -1,0 +1,44 @@
+{
+  "engines": {
+    "original": {
+      "path": "weights/yolo26m.fp16.engine",
+      "sha256": "b7cd6ed885683ed7c91a3409b2a1e59e6b99a6aecdeadaad8d133854208d262b"
+    },
+    "previous": {
+      "path": "artifacts/yolo26m-projections/selected/optimized.engine",
+      "sha256": "18cff540f5ae3fecb2675f6a8e3011b17ea434ca4bcd6e5bd210a4364ff3a23a"
+    },
+    "fused": {
+      "path": "artifacts/yolo26m-fusion/selected/optimized.engine",
+      "sha256": "8ea7adea4aa3607023ebf14a207048916482f98b83e380f839576ba3734b6fb5"
+    },
+    "rebuild": {
+      "path": "artifacts/yolo26m-fusion/rebuild/optimized.engine",
+      "sha256": "a7137f71146477465d08d73a8b905134cfcfe0913304417724fb0c3e044bc8c8"
+    }
+  },
+  "plugins": {
+    "previous": {
+      "path": "artifacts/yolo26m-projections/selected/libprojections.so",
+      "sha256": "838ff5df699cb44dd8b476bc3a88f1bf7d2210cecc88f388c7c7d25694301ee7"
+    },
+    "fused": {
+      "path": "artifacts/yolo26m-fusion/selected/libmultiscale.so",
+      "sha256": "ce9d6f774ae6066432180d92139936ddea39bf691e4326c437d5f3559166d575"
+    },
+    "rebuild": {
+      "path": "artifacts/yolo26m-fusion/rebuild/libmultiscale.so",
+      "sha256": "5463bce74b358d22b8dfd2be994d4f41e3abb1b901f2fd1ce11ce0526ded9af0"
+    }
+  },
+  "tensors": {
+    "bus": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+      "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+    },
+    "zidane": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+      "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+    }
+  }
+}

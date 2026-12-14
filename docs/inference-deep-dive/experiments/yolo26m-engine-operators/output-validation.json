@@ -1,0 +1,289 @@
+{
+  "scope": "YOLO26m FP16 engine, FP32 [1,300,6], strict ordered raw bytes and chapter 01 postprocessing, repeated twice per image",
+  "runner_sha256": "7bb9e919008e59f6384bc87edb14fe289ac3b4741532bb134383319ecfb7965c",
+  "cases": {
+    "blank_0.png": {
+      "input_png_sha256": "b44d13cc93611de3da3b081b55fb01613094e2a97acc5db0661604566462c52b",
+      "control_output_sha256": "a8e46107ab927e4864d95447b480e3626f9a7765c5d3b16fb6d56994448a237c",
+      "detections": 0,
+      "min_score_distance_from_0.25": 0.24998366832733154
+    },
+    "blank_114.png": {
+      "input_png_sha256": "3836a0ce148335e7977c0cc1063b74bc57cb7e47290a78cbd6e3e7cc47348a6c",
+      "control_output_sha256": "a8b3a30847c168df3f9b594f573362f5f17d3bd253ea0a26b5f9c5a42b09ad84",
+      "detections": 0,
+      "min_score_distance_from_0.25": 0.2499489188194275
+    },
+    "blank_255.png": {
+      "input_png_sha256": "93407c28655e22de8ad30c2b57640ced76c74e6b03d024f2b0499b075fc1d719",
+      "control_output_sha256": "569373df2e9643ce9fae45335655cd0dd1641a924a4c3d4604602ed8c6b35625",
+      "detections": 0,
+      "min_score_distance_from_0.25": 0.24998092651367188
+    },
+    "bus_bright.png": {
+      "input_png_sha256": "7fd210044af3c21b4ccad25674d7901e618fdccca48578a5f244be6ebab259e1",
+      "control_output_sha256": "8f060da0937bd4f387352e340d4f7ea4126d76998c340a78e45399a432d98920",
+      "detections": 5,
+      "min_score_distance_from_0.25": 0.197357177734375
+    },
+    "bus_crop.png": {
+      "input_png_sha256": "aa5dd4425aa51de33d08ed059fb9928acf4292de032692b4680a7aaf8d22c4f1",
+      "control_output_sha256": "6bba6c8846d9a3687435db82410d26721433ce0a7211ed3a0f6b39790d129ee9",
+      "detections": 3,
+      "min_score_distance_from_0.25": 0.192901611328125
+    },
+    "bus_dark.png": {
+      "input_png_sha256": "e5cf7a4112f924f9711f25c56550f9093866b9abb17fc6a836b80c06031b0918",
+      "control_output_sha256": "d0ed4c881f4c54be445161791ba160cd16aa03918fd724feb7eba6a824a6e0c1",
+      "detections": 5,
+      "min_score_distance_from_0.25": 0.220458984375
+    },
+    "bus_flip.png": {
+      "input_png_sha256": "dbfbbdcf7fd91c2b9bc76feec9836e22d4c91ffb235b42c885cbde527505386e",
+      "control_output_sha256": "fee6763a918867f2b4c2445620b09f8e63d3d79e5c372f0880f750c55729d58c",
+      "detections": 5,
+      "min_score_distance_from_0.25": 0.207275390625
+    },
+    "bus_half.png": {
+      "input_png_sha256": "2a3efc98dfef48f04b15883608c7ca79831b0cdd0200faddddaaa2bed5c2485a",
+      "control_output_sha256": "b4fac5bd16d2ba4c955f1a40fb43aad3f5030d364e4ecc35973356f18d0d9fe4",
+      "detections": 5,
+      "min_score_distance_from_0.25": 0.199676513671875
+    },
+    "bus_large.png": {
+      "input_png_sha256": "c9c0f635c638158bb800b4cdab9a35244215a9e7052c254529856199e6b85e07",
+      "control_output_sha256": "3bbc4a0d918a97200c8c8f3424801c6ff9a140c63d1d951142d3e40c59d8641a",
+      "detections": 5,
+      "min_score_distance_from_0.25": 0.16790771484375
+    },
+    "bus_original.png": {
+      "input_png_sha256": "bf5a9f8f6a89bb2ec24dff2121b2614344e76abc8a884bc66a46689ac0ee39c6",
+      "control_output_sha256": "2e9a2481286aab4cb54a0a7457f5af8630e577f21b0b6d472d54b1d6caea0f38",
+      "detections": 5,
+      "min_score_distance_from_0.25": 0.13641357421875
+    },
+    "bus_tiles.png": {
+      "input_png_sha256": "39fd75d22008437c9097f40fda90351acd79938577bff11183190b3e8ac3453d",
+      "control_output_sha256": "9b5af409ae278d2ba865a0576d661a5c209cf221e053858b9f5b95584ea5b68b",
+      "detections": 21,
+      "min_score_distance_from_0.25": 0.1038818359375
+    },
+    "checker.png": {
+      "input_png_sha256": "cb0cffec3150c5363902d566a88c89cfd1c311ea201f5be23cd85227f836c29c",
+      "control_output_sha256": "0963053964ad6dc66aa25c346824ea06b7d4a05f8967fb2e6375646f43ac756b",
+      "detections": 1,
+      "min_score_distance_from_0.25": 0.088134765625
+    },
+    "noise.png": {
+      "input_png_sha256": "00537b6e4683cdecf018b97e89538ffa101be28f371c1ce10277c446beab4648",
+      "control_output_sha256": "8f37ba01aeed2ce92a324f45c22772fcefd4e58c2b1f05459bcd963f58f22e6f",
+      "detections": 0,
+      "min_score_distance_from_0.25": 0.12060546875
+    },
+    "zidane_bright.png": {
+      "input_png_sha256": "b73637855e10fa56165c6d78aeea6505ee911c1a2badcefcd1c849b0cf4d51e4",
+      "control_output_sha256": "a244d8f262972e7ff8134b2da69e7fdb1322881ccd2ed1f9f92bb1db9aadd751",
+      "detections": 3,
+      "min_score_distance_from_0.25": 0.046875
+    },
+    "zidane_crop.png": {
+      "input_png_sha256": "509f6abbf00ce9f9dc8251fd671fcf0d90a24d18e951176efb7c5daae1e3f583",
+      "control_output_sha256": "0db61a59a0661e17a3c8c36048e0fa68a0f15e43df9120b920224e6445691651",
+      "detections": 4,
+      "min_score_distance_from_0.25": 0.193572998046875
+    },
+    "zidane_dark.png": {
+      "input_png_sha256": "507e26212c74e055dffd1ddc9952d06eeb5ad16e28d40c492584a5349f651b7f",
+      "control_output_sha256": "2f255b137799c83dc3f4b4511ef5b9a9c7eaf279f36ac81e1e77c3d867ceb4be",
+      "detections": 3,
+      "min_score_distance_from_0.25": 0.15191650390625
+    },
+    "zidane_flip.png": {
+      "input_png_sha256": "3afdfb501075dfd7ea468436537ae5b74871ccf715d6e13fb89a24c32ffb7668",
+      "control_output_sha256": "5edf5200b16ae27a26627abea43a836535f0dc847b2468faad70cefcb5fe52ad",
+      "detections": 4,
+      "min_score_distance_from_0.25": 0.0628662109375
+    },
+    "zidane_half.png": {
+      "input_png_sha256": "edef7a9a66b1ad7e8a8d141e2afae69348ba0932bb9feedeea6705321d469d55",
+      "control_output_sha256": "d96520d49385f3ac7797daa08fa46e01d54684b4212bb061e298369c8784494a",
+      "detections": 3,
+      "min_score_distance_from_0.25": 0.14105224609375
+    },
+    "zidane_large.png": {
+      "input_png_sha256": "ee5b209969008629c174f66e2ebeca863671fb275171ae7ba54920b14824d576",
+      "control_output_sha256": "d96520d49385f3ac7797daa08fa46e01d54684b4212bb061e298369c8784494a",
+      "detections": 3,
+      "min_score_distance_from_0.25": 0.14105224609375
+    },
+    "zidane_original.png": {
+      "input_png_sha256": "6c2f6c030c660af02e1827b63e34ecd9045afd4751fd02abb760e06db6bbe7bf",
+      "control_output_sha256": "d96520d49385f3ac7797daa08fa46e01d54684b4212bb061e298369c8784494a",
+      "detections": 3,
+      "min_score_distance_from_0.25": 0.14105224609375
+    },
+    "zidane_tiles.png": {
+      "input_png_sha256": "a6588ad52ce3ccddee3986547ab26b16357333b89d9e3bb0bd8870c8b63bcb80",
+      "control_output_sha256": "ee9b59d77194c5018df70c4a4e271082a8407dfb1bc890a81c1a4afa92ee89ba",
+      "detections": 13,
+      "min_score_distance_from_0.25": 0.012939453125
+    }
+  },
+  "comparisons": {
+    "fused": {
+      "report": "artifacts/inference-deep-dive/yolo26m-engine-operators/validation-fused/report.json",
+      "report_sha256": "b2d97ce416def6f3d0eabf60b4c4ee4c15e7acfec7f507b904dc94ff28843251",
+      "engines": {
+        "control": {
+          "argv": [
+            "artifacts/inference-deep-dive/engine-validation/dump_outputs",
+            "artifacts/yolo26m-2026-10-15/engines/control.engine",
+            "artifacts/inference-deep-dive/engine-validation/fixtures",
+            "artifacts/inference-deep-dive/yolo26m-engine-operators/validation-fused/control"
+          ],
+          "engine_sha256": "b7cd6ed885683ed7c91a3409b2a1e59e6b99a6aecdeadaad8d133854208d262b",
+          "plugins_sha256": []
+        },
+        "candidate": {
+          "argv": [
+            "artifacts/inference-deep-dive/engine-validation/dump_outputs",
+            "artifacts/inference-deep-dive/yolo26m-engine-operators/fused.engine",
+            "artifacts/inference-deep-dive/engine-validation/fixtures",
+            "artifacts/inference-deep-dive/yolo26m-engine-operators/validation-fused/candidate",
+            "artifacts/neck-fusion/libresize_concat.so"
+          ],
+          "engine_sha256": "3970e2da9e2672eeb6b115910c2c1cf56fb86b4b4bd91cd3d4565a6f0e42a2e9",
+          "plugins_sha256": [
+            "3d2e8bf60428d0c322e0cd67fd79f082487d10bd386d9966590e6cbed4eb9d17"
+          ]
+        }
+      },
+      "totals": {
+        "images": 21,
+        "checked_raw_fp32": 37800,
+        "raw_identical_images": 21,
+        "bit_differences": 0,
+        "first_difference": null,
+        "row_multiset_identical_images": 21,
+        "max_abs_by_column": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 0.0,
+          "y2": 0.0,
+          "score": 0.0,
+          "class_id": 0.0
+        },
+        "class_id_differences": 0,
+        "score_threshold_crossings": 0,
+        "detections_identical_images": 21,
+        "detection_counts": [
+          91,
+          91
+        ]
+      }
+    },
+    "rebuilt": {
+      "report": "artifacts/inference-deep-dive/yolo26m-engine-operators/validation-rebuilt/report.json",
+      "report_sha256": "ba421146a783c51372e639f13dc3012b421fa0c1d1201712e9a18cc0ee891a1c",
+      "engines": {
+        "control": {
+          "argv": [
+            "artifacts/inference-deep-dive/engine-validation/dump_outputs",
+            "artifacts/yolo26m-2026-10-15/engines/control.engine",
+            "artifacts/inference-deep-dive/engine-validation/fixtures",
+            "artifacts/inference-deep-dive/yolo26m-engine-operators/validation-rebuilt/control"
+          ],
+          "engine_sha256": "b7cd6ed885683ed7c91a3409b2a1e59e6b99a6aecdeadaad8d133854208d262b",
+          "plugins_sha256": []
+        },
+        "candidate": {
+          "argv": [
+            "artifacts/inference-deep-dive/engine-validation/dump_outputs",
+            "artifacts/inference-deep-dive/yolo26m-engine-operators/rebuilt.engine",
+            "artifacts/inference-deep-dive/engine-validation/fixtures",
+            "artifacts/inference-deep-dive/yolo26m-engine-operators/validation-rebuilt/candidate"
+          ],
+          "engine_sha256": "031b4721c7a9ba0e1a1f8e77a5035f4acbafe9544b283a50a793aaf1483eff6b",
+          "plugins_sha256": []
+        }
+      },
+      "totals": {
+        "images": 21,
+        "checked_raw_fp32": 37800,
+        "raw_identical_images": 21,
+        "bit_differences": 0,
+        "first_difference": null,
+        "row_multiset_identical_images": 21,
+        "max_abs_by_column": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 0.0,
+          "y2": 0.0,
+          "score": 0.0,
+          "class_id": 0.0
+        },
+        "class_id_differences": 0,
+        "score_threshold_crossings": 0,
+        "detections_identical_images": 21,
+        "detection_counts": [
+          91,
+          91
+        ]
+      }
+    },
+    "grouped": {
+      "report": "artifacts/inference-deep-dive/yolo26m-engine-operators/validation-grouped/report.json",
+      "report_sha256": "377939d4b600572dceb4690f37555ef8935f9df7b39eb4a854ad9fb431d93cc5",
+      "engines": {
+        "control": {
+          "argv": [
+            "artifacts/inference-deep-dive/engine-validation/dump_outputs",
+            "artifacts/yolo26m-2026-10-15/engines/control.engine",
+            "artifacts/inference-deep-dive/engine-validation/fixtures",
+            "artifacts/inference-deep-dive/yolo26m-engine-operators/validation-grouped/control"
+          ],
+          "engine_sha256": "b7cd6ed885683ed7c91a3409b2a1e59e6b99a6aecdeadaad8d133854208d262b",
+          "plugins_sha256": []
+        },
+        "candidate": {
+          "argv": [
+            "artifacts/inference-deep-dive/engine-validation/dump_outputs",
+            "artifacts/yolo26m-2026-10-15/engines/grouped.engine",
+            "artifacts/inference-deep-dive/engine-validation/fixtures",
+            "artifacts/inference-deep-dive/yolo26m-engine-operators/validation-grouped/candidate"
+          ],
+          "engine_sha256": "a3eabc58810b1fd1819d9aa00096b631f8d457d36a3dca56a3e2435fbb2c16d0",
+          "plugins_sha256": []
+        }
+      },
+      "totals": {
+        "images": 21,
+        "checked_raw_fp32": 37800,
+        "raw_identical_images": 21,
+        "bit_differences": 0,
+        "first_difference": null,
+        "row_multiset_identical_images": 21,
+        "max_abs_by_column": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 0.0,
+          "y2": 0.0,
+          "score": 0.0,
+          "class_id": 0.0
+        },
+        "class_id_differences": 0,
+        "score_threshold_crossings": 0,
+        "detections_identical_images": 21,
+        "detection_counts": [
+          91,
+          91
+        ]
+      }
+    }
+  },
+  "isolated_plugin_log": [
+    "PASS side=20, checked 1638400 FP16 words against CPU resize + concat",
+    "PASS side=40, checked 6553600 FP16 words against CPU resize + concat"
+  ],
+  "limitations": "Two distinct source JPEGs and 19 derived/synthetic fixtures. No mAP or full-dataset equivalence claim."
+}

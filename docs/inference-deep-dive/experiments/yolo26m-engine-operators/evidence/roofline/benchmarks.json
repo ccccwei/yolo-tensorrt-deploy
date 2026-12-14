@@ -1,0 +1,218 @@
+{
+  "device": {
+    "date": "2026-12-14",
+    "gpu": "NVIDIA GeForce RTX 3060 12 GB / GA106 / 28 SM / sm_86",
+    "driver": "525.147.05",
+    "cuda": "11.8",
+    "trt": "8.6.1.6",
+    "ncu": "2022.3.0.0",
+    "RmProfilingAdminOnly": 1,
+    "runtime_cudnn": "8.2.1",
+    "linked_cudnn": "8.9.0",
+    "sha256": {
+      "artifacts/yolo26m-sub3/selected/fast.engine": "cf4b88afcf65f60978f388a5f252b989027dece9e2c8dde842b1b658f02376c2",
+      "artifacts/yolo26m-sub3/selected/libyolo.so": "35f953a2a41cf1e7ffcc43092838f996fd8de2f73f64fac6c3487fa5e753bc60",
+      "artifacts/yolo26m-sub3/selected/fast.layers.json": "6bea12beea79b0a36523cfb3ff9c28ba055537df56e686460e36a197472ab37c",
+      "artifacts/yolo26m-roofline/kernel_trace": "8153af6f7454a205cb5f52308f1f7d54e1f9df7e06de8474957af6447ca12729",
+      "artifacts/yolo26m-roofline/libwide.so": "bfdc597f0872feeb5946e514c039d9fa59600c58dec2d694f8c0ded57133c581",
+      "artifacts/yolo26m-roofline/sppf64.cu": "a312552be1fd66470bfe458ffc36a342983df99a076e6e2507fbbf226ee806ce"
+    }
+  },
+  "benchmarks": {
+    "paired": {
+      "inputs": {
+        "engines": {
+          "previous": {
+            "path": "artifacts/yolo26m-graph-round2/trt-pack.engine",
+            "sha256": "5c18ee4cbbbc6f99d4b5d68c9d3b24a6640bc4127aaf68a26282455449eeaffa"
+          },
+          "fast": {
+            "path": "artifacts/yolo26m-sub3/selected/fast.engine",
+            "sha256": "cf4b88afcf65f60978f388a5f252b989027dece9e2c8dde842b1b658f02376c2"
+          }
+        },
+        "plugins": {
+          "previous": {
+            "path": "artifacts/yolo26m-graph-round2/libqkv.so",
+            "sha256": "22475c9839a680c977993723fa67a02aad28c83d4cc30438b42f54766432c31e"
+          },
+          "fast": {
+            "path": "artifacts/yolo26m-sub3/selected/libyolo.so",
+            "sha256": "35f953a2a41cf1e7ffcc43092838f996fd8de2f73f64fac6c3487fa5e753bc60"
+          }
+        },
+        "tensors": {
+          "bus": {
+            "path": "artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+            "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+          },
+          "zidane": {
+            "path": "artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+            "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+          }
+        }
+      },
+      "previous": {
+        "n": 8000,
+        "p50_ms": 3.17651,
+        "p95_ms": 3.20752,
+        "p99_ms": 3.21533,
+        "max_ms": 3.22656,
+        "at_least_3_ms": 8000,
+        "qps": 314.6033,
+        "sm_mhz_median_util_ge90": 1897.0
+      },
+      "fast": {
+        "n": 8000,
+        "p50_ms": 2.92346,
+        "p95_ms": 2.95532,
+        "p99_ms": 2.96436,
+        "max_ms": 2.99219,
+        "at_least_3_ms": 0,
+        "qps": 341.7225,
+        "sm_mhz_median_util_ge90": 1897
+      },
+      "saved_us": {
+        "1-bus": 264.28,
+        "1-zidane": 261.23,
+        "2-bus": 252.93,
+        "2-zidane": 248.78,
+        "3-bus": 252.2,
+        "3-zidane": 255.86,
+        "4-bus": 252.93,
+        "4-zidane": 250.0
+      },
+      "p50_drop_pct": 7.96629
+    },
+    "launch": {
+      "inputs": {
+        "engines": {
+          "enqueue": {
+            "path": "artifacts/yolo26m-sub3/selected/fast.engine",
+            "sha256": "cf4b88afcf65f60978f388a5f252b989027dece9e2c8dde842b1b658f02376c2"
+          },
+          "fast": {
+            "path": "artifacts/yolo26m-sub3/selected/fast.engine",
+            "sha256": "cf4b88afcf65f60978f388a5f252b989027dece9e2c8dde842b1b658f02376c2"
+          }
+        },
+        "plugins": {
+          "enqueue": {
+            "path": "artifacts/yolo26m-sub3/selected/libyolo.so",
+            "sha256": "35f953a2a41cf1e7ffcc43092838f996fd8de2f73f64fac6c3487fa5e753bc60"
+          },
+          "fast": {
+            "path": "artifacts/yolo26m-sub3/selected/libyolo.so",
+            "sha256": "35f953a2a41cf1e7ffcc43092838f996fd8de2f73f64fac6c3487fa5e753bc60"
+          }
+        },
+        "tensors": {
+          "bus": {
+            "path": "artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+            "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+          },
+          "zidane": {
+            "path": "artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+            "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+          }
+        }
+      },
+      "enqueue": {
+        "n": 8000,
+        "p50_ms": 3.11377,
+        "p95_ms": 3.13647,
+        "p99_ms": 3.14282,
+        "max_ms": 3.16626,
+        "at_least_3_ms": 8000,
+        "qps": 320.859,
+        "sm_mhz_median_util_ge90": 1905
+      },
+      "fast": {
+        "n": 8000,
+        "p50_ms": 2.94312,
+        "p95_ms": 2.96851,
+        "p99_ms": 2.97681,
+        "max_ms": 2.99097,
+        "at_least_3_ms": 0,
+        "qps": 339.1516,
+        "sm_mhz_median_util_ge90": 1882.0
+      },
+      "saved_us": {
+        "1-bus": 158.69,
+        "1-zidane": 171.88,
+        "2-bus": 167.73,
+        "2-zidane": 171.745,
+        "3-bus": 161.74,
+        "3-zidane": 179.2,
+        "4-bus": 173.09,
+        "4-zidane": 163.82
+      },
+      "p50_drop_pct": 5.48049
+    },
+    "sppf": {
+      "inputs": {
+        "engines": {
+          "wide": {
+            "path": "artifacts/yolo26m-sub3/selected/fast.engine",
+            "sha256": "cf4b88afcf65f60978f388a5f252b989027dece9e2c8dde842b1b658f02376c2"
+          },
+          "fast": {
+            "path": "artifacts/yolo26m-sub3/selected/fast.engine",
+            "sha256": "cf4b88afcf65f60978f388a5f252b989027dece9e2c8dde842b1b658f02376c2"
+          }
+        },
+        "plugins": {
+          "wide": {
+            "path": "artifacts/yolo26m-roofline/libwide.so",
+            "sha256": "bfdc597f0872feeb5946e514c039d9fa59600c58dec2d694f8c0ded57133c581"
+          },
+          "fast": {
+            "path": "artifacts/yolo26m-sub3/selected/libyolo.so",
+            "sha256": "35f953a2a41cf1e7ffcc43092838f996fd8de2f73f64fac6c3487fa5e753bc60"
+          }
+        },
+        "tensors": {
+          "bus": {
+            "path": "artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+            "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+          },
+          "zidane": {
+            "path": "artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+            "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+          }
+        }
+      },
+      "fast": {
+        "n": 8000,
+        "p50_ms": 2.93176,
+        "p95_ms": 2.95618,
+        "p99_ms": 2.96558,
+        "max_ms": 2.98596,
+        "at_least_3_ms": 0,
+        "qps": 341.497,
+        "sm_mhz_median_util_ge90": 1890.0
+      },
+      "wide": {
+        "n": 8000,
+        "p50_ms": 2.92065,
+        "p95_ms": 2.94702,
+        "p99_ms": 2.9563,
+        "max_ms": 2.98193,
+        "at_least_3_ms": 0,
+        "qps": 342.2322,
+        "sm_mhz_median_util_ge90": 1890
+      },
+      "saved_us": {
+        "1-bus": 11.17,
+        "1-zidane": -4.635,
+        "2-bus": 3.9,
+        "2-zidane": 15.38,
+        "3-bus": 10.25,
+        "3-zidane": 4.15,
+        "4-bus": 7.32,
+        "4-zidane": 10.19
+      },
+      "p50_drop_pct": 0.37895
+    }
+  }
+}

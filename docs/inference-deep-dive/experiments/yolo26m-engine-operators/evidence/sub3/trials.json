@@ -1,0 +1,228 @@
+{
+  "deconv": {
+    "validation": {
+      "images": 21,
+      "checked_raw_fp32": 37800,
+      "raw_identical_images": 21,
+      "bit_differences": 0,
+      "first_difference": null,
+      "row_multiset_identical_images": 21,
+      "max_abs_by_column": {
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 0.0,
+        "score": 0.0,
+        "class_id": 0.0
+      },
+      "class_id_differences": 0,
+      "score_threshold_crossings": 0,
+      "detections_identical_images": 21,
+      "detection_counts": [
+        91,
+        91
+      ]
+    },
+    "profile_us": {
+      "Reformatting CopyNode for Input Tensor 0 to /model.11/NearestDeconv": 4.7053,
+      "/model.11/NearestDeconv": 1750.32,
+      "Reformatting CopyNode for Output Tensor 0 to /model.11/NearestDeconv": 16.3398,
+      "Reformatting CopyNode for Input Tensor 0 to /model.14/NearestDeconv": 16.0576,
+      "/model.14/NearestDeconv": 1811.85,
+      "Reformatting CopyNode for Output Tensor 0 to /model.14/NearestDeconv": 62.6335
+    }
+  },
+  "dw": {
+    "validation": {
+      "images": 21,
+      "checked_raw_fp32": 37800,
+      "raw_identical_images": 17,
+      "bit_differences": 14,
+      "first_difference": {
+        "image": "bus_crop.png",
+        "row": 230,
+        "column": "score",
+        "control": 8.028745651245117e-05,
+        "candidate": 8.094310760498047e-05,
+        "control_bits": "38a86000",
+        "candidate_bits": "38a9c000"
+      },
+      "row_multiset_identical_images": 17,
+      "max_abs_by_column": {
+        "x1": 333.9375,
+        "y1": 3.75,
+        "x2": 367.0,
+        "y2": 14.5,
+        "score": 0.0009765625,
+        "class_id": 0.0
+      },
+      "class_id_differences": 0,
+      "score_threshold_crossings": 0,
+      "detections_identical_images": 20,
+      "detection_counts": [
+        91,
+        91
+      ]
+    },
+    "profile_us": {
+      "/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/DwSilu": 5.4342,
+      "/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/DwSilu": 4.2187,
+      "/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/DwSilu": 13.0288,
+      "/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/DwSilu": 7.5936,
+      "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/DwSilu": 24.9774,
+      "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/DwSilu": 25.512
+    }
+  },
+  "pair-2": {
+    "validation": {
+      "images": 21,
+      "checked_raw_fp32": 37800,
+      "raw_identical_images": 21,
+      "bit_differences": 0,
+      "first_difference": null,
+      "row_multiset_identical_images": 21,
+      "max_abs_by_column": {
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 0.0,
+        "score": 0.0,
+        "class_id": 0.0
+      },
+      "class_id_differences": 0,
+      "score_threshold_crossings": 0,
+      "detections_identical_images": 21,
+      "detection_counts": [
+        91,
+        91
+      ]
+    },
+    "profile_us": {
+      "/model.2/cv1/conv/Conv + PWN(PWN(/model.2/cv1/act/Sigmoid), /model.2/cv1/act/Mul)": 57.9085,
+      "/model.2/m.0/Pair": 25.5409,
+      "/model.2/m.0/m/m.0/cv1/conv/Conv + PWN(PWN(/model.2/m.0/m/m.0/cv1/act/Sigmoid), /model.2/m.0/m/m.0/cv1/act/Mul)": 33.2694,
+      "/model.2/m.0/m/m.0/cv2/conv/Conv + PWN(PWN(PWN(/model.2/m.0/m/m.0/cv2/act/Sigmoid), /model.2/m.0/m/m.0/cv2/act/Mul), /model.2/m.0/m/m.0/Add)": 35.1494,
+      "/model.2/m.0/m/m.1/cv1/conv/Conv + PWN(PWN(/model.2/m.0/m/m.1/cv1/act/Sigmoid), /model.2/m.0/m/m.1/cv1/act/Mul)": 32.3105,
+      "/model.2/m.0/m/m.1/cv2/conv/Conv + PWN(PWN(PWN(/model.2/m.0/m/m.1/cv2/act/Sigmoid), /model.2/m.0/m/m.1/cv2/act/Mul), /model.2/m.0/m/m.1/Add)": 33.5594,
+      "/model.2/m.0/m/m.1/Add_output_0 copy": 14.546,
+      "/model.2/m.0/cv2/act/Mul_output_0 copy": 13.6826,
+      "/model.2/m.0/cv3/conv/Conv + PWN(PWN(/model.2/m.0/cv3/act/Sigmoid), /model.2/m.0/cv3/act/Mul)": 28.9041,
+      "/model.2/cv1/act/Mul_output_0 copy": 43.1872,
+      "/model.2/cv2/conv/Conv + PWN(PWN(/model.2/cv2/act/Sigmoid), /model.2/cv2/act/Mul)": 117.253
+    }
+  },
+  "pair-all": {
+    "validation": {
+      "images": 21,
+      "checked_raw_fp32": 37800,
+      "raw_identical_images": 0,
+      "bit_differences": 25350,
+      "first_difference": {
+        "image": "blank_0.png",
+        "row": 0,
+        "column": "y1",
+        "control": 82.25,
+        "candidate": 81.75,
+        "control_bits": "42a48000",
+        "candidate_bits": "42a38000"
+      },
+      "row_multiset_identical_images": 0,
+      "max_abs_by_column": {
+        "x1": 635.828125,
+        "y1": 587.75,
+        "x2": 630.8671875,
+        "y2": 633.96484375,
+        "score": 0.2474365234375,
+        "class_id": 79.0
+      },
+      "class_id_differences": 2605,
+      "score_threshold_crossings": 1,
+      "detections_identical_images": 6,
+      "detection_counts": [
+        91,
+        90
+      ]
+    },
+    "profile_us": {
+      "/model.2/m.0/Pair": 25.5689,
+      "/model.4/m.0/Pair": 16.3374,
+      "/model.6/m.0/Pair": 17.1868,
+      "/model.8/m.0/Pair": 13.9246,
+      "/model.13/m.0/Pair": 16.8632,
+      "/model.16/m.0/Pair": 16.1253,
+      "/model.19/m.0/Pair": 16.875
+    }
+  },
+  "dilate": {
+    "validation": {
+      "images": 21,
+      "checked_raw_fp32": 37800,
+      "raw_identical_images": 21,
+      "bit_differences": 0,
+      "first_difference": null,
+      "row_multiset_identical_images": 21,
+      "max_abs_by_column": {
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 0.0,
+        "score": 0.0,
+        "class_id": 0.0
+      },
+      "class_id_differences": 0,
+      "score_threshold_crossings": 0,
+      "detections_identical_images": 21,
+      "detection_counts": [
+        91,
+        91
+      ]
+    },
+    "profile_us": {
+      "/model.2/m.0/cv1/conv/Conv + PWN(PWN(/model.2/m.0/cv1/act/Sigmoid), /model.2/m.0/cv1/act/Mul)": 33.5332,
+      "/model.2/m.0/m/m.0/cv1/conv/Conv + PWN(PWN(/model.2/m.0/m/m.0/cv1/act/Sigmoid), /model.2/m.0/m/m.0/cv1/act/Mul)": 33.3486,
+      "/model.2/m.0/m/m.0/cv2/conv/Conv + PWN(PWN(PWN(/model.2/m.0/m/m.0/cv2/act/Sigmoid), /model.2/m.0/m/m.0/cv2/act/Mul), /model.2/m.0/m/m.0/Add)": 34.2792,
+      "/model.2/m.0/cv2/conv/Conv + PWN(PWN(/model.2/m.0/cv2/act/Sigmoid), /model.2/m.0/cv2/act/Mul)": 35.6468,
+      "/model.4/m.0/cv1/conv/Conv + PWN(PWN(/model.4/m.0/cv1/act/Sigmoid), /model.4/m.0/cv1/act/Mul)": 19.6651,
+      "/model.4/m.0/m/m.0/cv1/conv/Conv + PWN(PWN(/model.4/m.0/m/m.0/cv1/act/Sigmoid), /model.4/m.0/m/m.0/cv1/act/Mul)": 19.5694,
+      "/model.4/m.0/m/m.0/cv2/conv/Conv + PWN(PWN(PWN(/model.4/m.0/m/m.0/cv2/act/Sigmoid), /model.4/m.0/m/m.0/cv2/act/Mul), /model.4/m.0/m/m.0/Add)": 20.9137,
+      "/model.4/m.0/cv2/conv/Conv + PWN(PWN(/model.4/m.0/cv2/act/Sigmoid), /model.4/m.0/cv2/act/Mul)": 20.6568,
+      "/model.6/m.0/cv1/conv/Conv + PWN(PWN(/model.6/m.0/cv1/act/Sigmoid), /model.6/m.0/cv1/act/Mul)": 12.0721,
+      "/model.6/m.0/m/m.0/cv1/conv/Conv + PWN(PWN(/model.6/m.0/m/m.0/cv1/act/Sigmoid), /model.6/m.0/m/m.0/cv1/act/Mul)": 18.3681,
+      "/model.6/m.0/m/m.0/cv2/conv/Conv + PWN(PWN(PWN(/model.6/m.0/m/m.0/cv2/act/Sigmoid), /model.6/m.0/m/m.0/cv2/act/Mul), /model.6/m.0/m/m.0/Add)": 18.5946,
+      "/model.6/m.0/cv2/conv/Conv + PWN(PWN(/model.6/m.0/cv2/act/Sigmoid), /model.6/m.0/cv2/act/Mul)": 12.6266,
+      "/model.8/m.0/cv1/conv/Conv + PWN(PWN(/model.8/m.0/cv1/act/Sigmoid), /model.8/m.0/cv1/act/Mul)": 8.1749,
+      "/model.8/m.0/m/m.0/cv1/conv/Conv + PWN(PWN(/model.8/m.0/m/m.0/cv1/act/Sigmoid), /model.8/m.0/m/m.0/cv1/act/Mul)": 10.9454,
+      "/model.8/m.0/m/m.0/cv2/conv/Conv": 10.7321,
+      "PWN(PWN(PWN(/model.8/m.0/m/m.0/cv2/act/Sigmoid), /model.8/m.0/m/m.0/cv2/act/Mul), /model.8/m.0/m/m.0/Add)": 3.4783,
+      "/model.8/m.0/cv2/conv/Conv + PWN(PWN(/model.8/m.0/cv2/act/Sigmoid), /model.8/m.0/cv2/act/Mul)": 7.9868,
+      "/model.13/m.0/cv1/conv/Conv + PWN(PWN(/model.13/m.0/cv1/act/Sigmoid), /model.13/m.0/cv1/act/Mul)": 11.713,
+      "/model.13/m.0/m/m.0/cv1/conv/Conv + PWN(PWN(/model.13/m.0/m/m.0/cv1/act/Sigmoid), /model.13/m.0/m/m.0/cv1/act/Mul)": 18.3293,
+      "/model.13/m.0/m/m.0/cv2/conv/Conv + PWN(PWN(PWN(/model.13/m.0/m/m.0/cv2/act/Sigmoid), /model.13/m.0/m/m.0/cv2/act/Mul), /model.13/m.0/m/m.0/Add)": 18.4202,
+      "/model.13/m.0/cv2/conv/Conv + PWN(PWN(/model.13/m.0/cv2/act/Sigmoid), /model.13/m.0/cv2/act/Mul)": 12.6071,
+      "/model.16/m.0/cv1/conv/Conv + PWN(PWN(/model.16/m.0/cv1/act/Sigmoid), /model.16/m.0/cv1/act/Mul)": 19.4849,
+      "/model.16/m.0/m/m.0/cv1/conv/Conv + PWN(PWN(/model.16/m.0/m/m.0/cv1/act/Sigmoid), /model.16/m.0/m/m.0/cv1/act/Mul)": 19.4222,
+      "/model.16/m.0/m/m.0/cv2/conv/Conv + PWN(PWN(PWN(/model.16/m.0/m/m.0/cv2/act/Sigmoid), /model.16/m.0/m/m.0/cv2/act/Mul), /model.16/m.0/m/m.0/Add)": 20.318,
+      "/model.16/m.0/cv2/conv/Conv + PWN(PWN(/model.16/m.0/cv2/act/Sigmoid), /model.16/m.0/cv2/act/Mul)": 20.6157,
+      "/model.19/m.0/cv1/conv/Conv + PWN(PWN(/model.19/m.0/cv1/act/Sigmoid), /model.19/m.0/cv1/act/Mul)": 11.7941,
+      "/model.19/m.0/m/m.0/cv1/conv/Conv + PWN(PWN(/model.19/m.0/m/m.0/cv1/act/Sigmoid), /model.19/m.0/m/m.0/cv1/act/Mul)": 18.2319,
+      "/model.19/m.0/m/m.0/cv2/conv/Conv + PWN(PWN(PWN(/model.19/m.0/m/m.0/cv2/act/Sigmoid), /model.19/m.0/m/m.0/cv2/act/Mul), /model.19/m.0/m/m.0/Add)": 18.4596,
+      "/model.19/m.0/cv2/conv/Conv + PWN(PWN(/model.19/m.0/cv2/act/Sigmoid), /model.19/m.0/cv2/act/Mul)": 12.6271
+    }
+  },
+  "rgb": {
+    "command": "/usr/local/TensorRT/bin/trtexec --loadEngine=artifacts/yolo26m-sub3/rgb.engine --staticPlugins=artifacts/yolo26m-sub3/libstem.so --loadInputs=images:artifacts/grouped-topk-IAqxawtr/inputs/bus.bin --useCudaGraph --noDataTransfers --infStreams=1 --iterations=500 --warmUp=850 --duration=0",
+    "gpu_compute": "min = 2.94812 ms, max = 3.0249 ms, mean = 2.97064 ms, median = 2.96545 ms, percentile(90%) = 2.99316 ms, percentile(95%) = 2.99829 ms, percentile(99%) = 3.02283 ms"
+  },
+  "rgb-cache": {
+    "command": "/usr/local/TensorRT/bin/trtexec --loadEngine=artifacts/yolo26m-sub3/rgb.engine --staticPlugins=artifacts/yolo26m-sub3/libstem.so --loadInputs=images:artifacts/grouped-topk-IAqxawtr/inputs/bus.bin --useCudaGraph --noDataTransfers --infStreams=1 --iterations=500 --warmUp=850 --duration=0 --persistentCacheRatio=0.5",
+    "gpu_compute": "min = 2.95526 ms, max = 3.00952 ms, mean = 2.97896 ms, median = 2.97778 ms, percentile(90%) = 2.99219 ms, percentile(95%) = 2.99731 ms, percentile(99%) = 3.00446 ms"
+  },
+  "quad": {
+    "command": "/usr/local/TensorRT/bin/trtexec --loadEngine=artifacts/yolo26m-sub3/quad.engine --staticPlugins=artifacts/yolo26m-sub3/libyolo.so --loadInputs=images:artifacts/grouped-topk-IAqxawtr/inputs/bus.bin --useCudaGraph --noDataTransfers --infStreams=1 --iterations=500 --warmUp=850 --duration=0",
+    "gpu_compute": "min = 2.89075 ms, max = 2.97974 ms, mean = 2.92166 ms, median = 2.91833 ms, percentile(90%) = 2.94287 ms, percentile(95%) = 2.95935 ms, percentile(99%) = 2.97473 ms"
+  },
+  "quad-half2": {
+    "command": "/usr/local/TensorRT/bin/trtexec --loadEngine=artifacts/yolo26m-sub3/quad.engine --staticPlugins=artifacts/yolo26m-sub3/libhalf2.so --loadInputs=images:artifacts/grouped-topk-IAqxawtr/inputs/bus.bin --useCudaGraph --noDataTransfers --infStreams=1 --iterations=500 --warmUp=850 --duration=0",
+    "gpu_compute": "min = 2.8938 ms, max = 2.96643 ms, mean = 2.91601 ms, median = 2.90918 ms, percentile(90%) = 2.93677 ms, percentile(95%) = 2.94495 ms, percentile(99%) = 2.9624 ms"
+  }
+}

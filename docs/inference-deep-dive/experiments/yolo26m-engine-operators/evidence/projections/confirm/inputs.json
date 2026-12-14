@@ -1,0 +1,48 @@
+{
+  "engines": {
+    "old": {
+      "path": "artifacts/yolo26m-roofline/selected/combined.engine",
+      "sha256": "644fb2578746117e7ee967beb7db1c77d7aba24ffed36db3b489a0d9a39f7f91"
+    },
+    "neck": {
+      "path": "artifacts/yolo26m-projections/engines/pneck.engine",
+      "sha256": "cc2989c7dcbd624129d4e3fc27c3437296aa76a9d52a16027ba12b381d8a0d45"
+    },
+    "exit": {
+      "path": "artifacts/yolo26m-projections/engines/pexit.engine",
+      "sha256": "9983c4e34018f6b59e0966ff41ad9ecac728674d58008b5b8f5df064d69fb5e5"
+    },
+    "tail": {
+      "path": "artifacts/yolo26m-projections/engines/ptail.engine",
+      "sha256": "18cff540f5ae3fecb2675f6a8e3011b17ea434ca4bcd6e5bd210a4364ff3a23a"
+    }
+  },
+  "plugins": {
+    "old": {
+      "path": "artifacts/yolo26m-roofline/selected/libcombined.so",
+      "sha256": "f0d389d77543206fd39d0e423fdfbe042b7c286d4b6af8f3ff0f5970b5e80b68"
+    },
+    "neck": {
+      "path": "artifacts/yolo26m-projections/libneck.so",
+      "sha256": "7336edf7bffaddb1f32f150df76ba3124da4b3d542755d5962e1a6e234cda5cd"
+    },
+    "exit": {
+      "path": "artifacts/yolo26m-projections/libtail.so",
+      "sha256": "838ff5df699cb44dd8b476bc3a88f1bf7d2210cecc88f388c7c7d25694301ee7"
+    },
+    "tail": {
+      "path": "artifacts/yolo26m-projections/libtail.so",
+      "sha256": "838ff5df699cb44dd8b476bc3a88f1bf7d2210cecc88f388c7c7d25694301ee7"
+    }
+  },
+  "tensors": {
+    "bus": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+      "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+    },
+    "zidane": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+      "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "engines": {
+    "final": {
+      "path": "artifacts/yolo26m-pipeline/variants/final.engine",
+      "sha256": "a5b49fb6a5def651a16db21a8e04d851b76f913b1aa1187c84a53ee30fc5a747"
+    },
+    "joins": {
+      "path": "artifacts/yolo26m-pipeline/variants/final.engine",
+      "sha256": "a5b49fb6a5def651a16db21a8e04d851b76f913b1aa1187c84a53ee30fc5a747"
+    }
+  },
+  "plugins": {
+    "final": {
+      "path": "artifacts/yolo26m-pipeline/pipeline.so",
+      "sha256": "b4929eeaaefa91b915d3c30079658b175fa14771d5a1959a2f4b99d9d3f1c5ce"
+    },
+    "joins": {
+      "path": "artifacts/yolo26m-pipeline/joins.so",
+      "sha256": "ff19f5369822692f273d818ddea54be7594b23622f2e79800edd81528334a6dc"
+    }
+  },
+  "tensors": {
+    "bus": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/bus.bin",
+      "sha256": "c67c8bcf7b4962b20fc6f07fb9387219e21347c8413945f925385e427aaf7834"
+    },
+    "zidane": {
+      "path": "artifacts/grouped-topk-IAqxawtr/inputs/zidane.bin",
+      "sha256": "f4b03e2416cb30fa162e74d9035b8d715f003a1b228571861eab7bfa5c0be35b"
+    }
+  }
+}

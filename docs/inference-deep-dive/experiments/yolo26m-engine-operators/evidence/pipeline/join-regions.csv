@@ -1,0 +1,9 @@
+image,group,k,final_us,joins_us
+bus,model.6 exit,26,36.675,32.002
+bus,model.13 exit,64,36.483,32.002
+bus,model.19 entry,74,36.435,31.906
+bus,model.19 exit,81,36.547,32.098
+zidane,model.6 exit,26,36.259,33.7935
+zidane,model.13 exit,64,36.322,33.874
+zidane,model.19 entry,74,36.195,33.602
+zidane,model.19 exit,81,36.29,33.8745

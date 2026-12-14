@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/usr/local/TensorRT/bin/trtexec",
+    "--onnx=artifacts/yolo26m-projections/ptail.onnx",
+    "--saveEngine=artifacts/yolo26m-projections/engines/ptail.engine",
+    "--fp16",
+    "--memPoolSize=workspace:1024",
+    "--skipInference",
+    "--profilingVerbosity=detailed",
+    "--builderOptimizationLevel=3",
+    "--timingCacheFile=artifacts/yolo26m-projections/engines/ptail.cache",
+    "--exportLayerInfo=artifacts/yolo26m-projections/engines/ptail.layers.json",
+    "--staticPlugins=artifacts/yolo26m-projections/libtail.so"
+  ],
+  "onnx_sha256": "d1916cb2bd63ad3caab0c9ffcc7816ddb88dca73514340a5011de1308482d487",
+  "seed_sha256": "fcdff536944e9344931114714e3725ea05ef1168a60e25e2ffead9cd64a8cd1c",
+  "plugin_sha256": "838ff5df699cb44dd8b476bc3a88f1bf7d2210cecc88f388c7c7d25694301ee7",
+  "wall_s": 16.179464731016196,
+  "returncode": 0,
+  "engine_sha256": "18cff540f5ae3fecb2675f6a8e3011b17ea434ca4bcd6e5bd210a4364ff3a23a"
+}
