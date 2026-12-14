@@ -1,0 +1,15 @@
+from pathlib import Path
+p=Path(__file__).parent
+src=Path('tools/engine_plugins')
+s=(src/'projections/wide.cu').read_text()
+s=s.replace('YoloWide','YoloWidePacked').replace('yolo_wide','yolo_wide_packed')
+s=s.replace('    const int base = ((y0 + wy) * 40 + x0 + wx + row) * 16 + (wn / 32) * 4 + col;', '    const int base = ((y0 + wy) * 40 + x0 + row) * 32 + wn / 4 + col;')
+s=s.replace('    constexpr int U = Residual ? 9 : 36;\n#pragma unroll U','#pragma unroll')
+s=s.replace('tap * 4 + block','step')
+s=s.replace('    // Adjacent output tiles write the low/high halves of each 128-bit\n    // vector. The static filter permutation puts these pairs in order.','    // Permuting each 16-channel group makes pairs contiguous within the warp.')
+s=s.replace('auto idx = (base + r * 640) * 2 + (wn / 16) % 2;', 'auto idx = base + r * 1280;')
+(p/'wide_packed.cu').write_text(s)
+s=(src/'fuse_wide.py').read_text().replace('YoloWide','YoloWidePacked').replace('tap, group of 32 inputs','group of 32 inputs, tap').replace('reshape(-1, 4, 4, 2)', 'reshape(-1, 4, 2, 2)').replace('filters[:, oc, ic].ravel()', 'filters[:, oc, ic].swapaxes(0, 1).ravel()')
+(p/'fuse_wide_packed.py').write_text(s)
+s=(src/'check_wide.py').read_text().replace('YoloWide','YoloWidePacked').replace('fuse_wide.py','fuse_wide_packed.py')
+(p/'check_wide_packed.py').write_text(s)

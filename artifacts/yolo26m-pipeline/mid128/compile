@@ -1,0 +1,2 @@
+#!/bin/sh
+nvcc -std=c++17 -arch=sm_86 -O3 -Xcompiler=-fPIC -Xcompiler=-Wno-deprecated-declarations -isystem /usr/local/TensorRT/include -L/usr/local/TensorRT/lib -lnvinfer --cudart=shared -shared -Xptxas=-v "$1.cu" -o "$1.so" >"$1.log" 2>&1
