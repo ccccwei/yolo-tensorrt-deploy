@@ -1,0 +1,15 @@
+Images: 2 | Iterations per image: 1000 | Warmup per image: 200 | Graph: 1
+"bus.jpg" | setup_ms=9.97637
+"bus.jpg" | Detections: 5
+  CPU staging: mean=0.187 p50=0.161 p95=0.348 p99=0.481 ms
+  GPU (H2D+CUDA+TRT+D2H): mean=3.475 p50=3.465 p95=3.571 p99=3.608 ms
+  CPU postprocess: mean=0.003 p50=0.002 p95=0.005 p99=0.007 ms
+  Pipeline: mean=3.673 p50=3.649 p95=3.901 p99=4.051 ms
+"zidane.jpg" | setup_ms=7.413
+"zidane.jpg" | Detections: 3
+  CPU staging: mean=0.205 p50=0.177 p95=0.366 p99=0.522 ms
+  GPU (H2D+CUDA+TRT+D2H): mean=3.460 p50=3.445 p95=3.557 p99=3.596 ms
+  CPU postprocess: mean=0.002 p50=0.002 p95=0.004 p99=0.008 ms
+  Pipeline: mean=3.675 p50=3.648 p95=3.904 p99=4.090 ms
+Serial throughput: 272.078 images/s
+Saved: "results/05_cuda_graph"

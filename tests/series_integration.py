@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Small GPU integration regression: independent 02–07 chapters, stdlib only.
+"""Small GPU integration regression: independent 02–05 chapters, stdlib only.
 
 Run from any directory. Models and executables are supplied by the caller; all
 fixtures and program outputs live in a temporary directory. This checks results
@@ -21,19 +21,12 @@ VERSIONS = {
     "03": ("yolo_pinned_memory", "03_pinned_memory"),
     "04": ("yolo_async_pipeline", "04_async_pipeline"),
     "05": ("yolo_cuda_graph", "05_cuda_graph"),
-    "06": ("yolo_full_graph", "06_full_graph"),
-    "07": ("yolo_graph_pipeline", "07_graph_pipeline"),
 }
 CONFIGS = [
     ("03-baseline", "03", []),
     ("04-slots1", "04", ["1"]), ("04-slots2", "04", ["2"]),
     ("05-graph0", "05", ["0"]), ("05-graph1", "05", ["1"]),
     ("02-post0", "02", ["0"]), ("02-post1", "02", ["1"]),
-    ("06-graph0", "06", ["0"]), ("06-graph1", "06", ["1"]),
-    ("07-slots1-graph0", "07", ["1", "0"]),
-    ("07-slots1-graph1", "07", ["1", "1"]),
-    ("07-slots2-graph0", "07", ["2", "0"]),
-    ("07-slots2-graph1", "07", ["2", "1"]),
 ]
 TIMING_FIELDS = ["staging_ms", "gpu_ms", "postprocess_ms", "total_ms"]
 BASELINE_FIELDS = ["preprocess_ms", "infer_ms", "postprocess_ms", "total_ms"]
@@ -177,9 +170,7 @@ def main():
         single.mkdir()
         shutil.copyfile(fixtures / "bus,fixture.jpg", single / "bus,fixture.jpg")
         single_reference = {"bus,fixture.jpg": reference["bus,fixture.jpg"]}
-        drain_configs = [("04-drain", "04", ["2"]),
-                         ("07-drain-graph0", "07", ["2", "0"]),
-                         ("07-drain-graph1", "07", ["2", "1"])]
+        drain_configs = [("04-drain", "04", ["2"])]
         for label, version, switches in drain_configs:
             result = run_program(bin_dir, engine, single, root / label, version, ["1", "0", *switches])
             compare_detections(validate_results(result, version, list(single_reference), 1), single_reference, label)
@@ -193,12 +184,10 @@ def main():
         for version in VERSIONS:
             invalid = [["0", "0"], ["1", "-1"], ["1x", "0"], ["2147483648", "0"],
                        ["1", "0", "1", "1", "unexpected"]]
-            if version in ("04", "07"):
+            if version == "04":
                 invalid.extend([["1", "0", "0"], ["1", "0", "3"]])
-            if version in ("02", "05", "06"):
+            if version in ("02", "05"):
                 invalid.extend([["1", "0", "2"], ["1", "0", "-1"]])
-            if version == "07":
-                invalid.extend([["1", "0", "2", "2"], ["1", "0", "2", "-1"]])
             for index, arguments in enumerate(invalid):
                 run_program(bin_dir, engine, fixtures, root / f"{version}-invalid-{index}",
                             version, arguments, success=False)
